@@ -120,6 +120,12 @@ FONT_PATH = "./docs/STZHONGS.TTF"
 # Crawl interval
 CRAWLER_MAX_SLEEP_SEC = 2
 
+FOLLOW_MODE_VIDEO_LIMIT = 7
+FOLLOW_MODE_COMMENT_LIMIT = 10
+RECORD_EXPIRATION_DAYS = 30
+ENABLE_RECORDER_BACKUP = True
+MAX_SEARCH_PAGES_LIMIT = 5
+
 from .bilibili_config import *
 from .xhs_config import *
 from .dy_config import *

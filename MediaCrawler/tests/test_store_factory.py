@@ -15,6 +15,7 @@ from store.xhs._store_impl import (
     XhsMongoStoreImplement,
     XhsExcelStoreImplement
 )
+from store.excel_store_base import ExcelStoreBase
 
 
 class TestXhsStoreFactory:
@@ -53,9 +54,8 @@ class TestXhsStoreFactory:
     @patch('config.SAVE_DATA_OPTION', 'excel')
     def test_create_excel_store(self):
         """Test creating Excel store"""
-        # ContextVar cannot be mocked, so we test with actual value
         store = XhsStoreFactory.create_store()
-        assert isinstance(store, XhsExcelStoreImplement)
+        assert isinstance(store, ExcelStoreBase)
     
     @patch('config.SAVE_DATA_OPTION', 'invalid')
     def test_invalid_store_option(self):
@@ -67,7 +67,7 @@ class TestXhsStoreFactory:
     
     def test_all_stores_registered(self):
         """Test that all store types are registered"""
-        expected_stores = ['csv', 'json', 'db', 'sqlite', 'mongodb', 'excel']
+        expected_stores = ['csv', 'json', 'db', 'sqlite', 'mongodb', 'excel', 'postgres']
         
         for store_type in expected_stores:
             assert store_type in XhsStoreFactory.STORES

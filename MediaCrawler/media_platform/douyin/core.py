@@ -53,6 +53,7 @@ class DouYinCrawler(AbstractCrawler):
     cdp_manager: Optional[CDPBrowserManager]
 
     def __init__(self) -> None:
+        super().__init__()
         self.index_url = "https://www.douyin.com"
         self.cdp_manager = None
         self.ip_proxy_pool = None  # Proxy IP pool for automatic proxy refresh
@@ -111,6 +112,9 @@ class DouYinCrawler(AbstractCrawler):
             elif config.CRAWLER_TYPE == "creator":
                 # Get the information and comments of the specified creator
                 await self.get_creators_and_videos()
+            elif config.CRAWLER_TYPE == "follow":
+                # Get the latest information and comments of the specified creator
+                await self.get_creators_and_videos_follow_mode()
 
             utils.logger.info("[DouYinCrawler.start] Douyin Crawler finished ...")
 
@@ -152,20 +156,41 @@ class DouYinCrawler(AbstractCrawler):
                     break
                 dy_search_id = posts_res.get("extra", {}).get("logid", "")
                 page_aweme_list = []
+                new_videos_in_page = 0
                 for post_item in posts_res.get("data"):
                     try:
                         aweme_info: Dict = (post_item.get("aweme_info") or post_item.get("aweme_mix_info", {}).get("mix_items")[0])
                     except TypeError:
                         continue
-                    aweme_list.append(aweme_info.get("aweme_id", ""))
-                    page_aweme_list.append(aweme_info.get("aweme_id", ""))
+                    
+                    aweme_id = aweme_info.get("aweme_id", "")
+                    if self.recorder.is_crawled(aweme_id):
+                        utils.logger.info(f"[DouYinCrawler.search] Skip crawled video: {aweme_id}")
+                        continue
+                        
+                    aweme_list.append(aweme_id)
+                    page_aweme_list.append(aweme_id)
+                    new_videos_in_page += 1
+                    
                     await douyin_store.update_douyin_aweme(aweme_item=aweme_info)
                     await self.get_aweme_media(aweme_item=aweme_info)
                 
-                # Batch get note comments for the current page
-                await self.batch_get_note_comments(page_aweme_list)
+                total_crawled_count = len(aweme_list)
+                if total_crawled_count >= config.CRAWLER_MAX_NOTES_COUNT:
+                    utils.logger.info(f"[DouYinCrawler.search] Reached target new video count: {total_crawled_count}")
+                    if page_aweme_list:
+                        await self.batch_get_note_comments(page_aweme_list)
+                    break
 
-                # Sleep after each page navigation
+                if (page - start_page + 1) >= config.MAX_SEARCH_PAGES_LIMIT:
+                    utils.logger.info(f"[DouYinCrawler.search] Reached max search pages limit: {config.MAX_SEARCH_PAGES_LIMIT}")
+                    if page_aweme_list:
+                        await self.batch_get_note_comments(page_aweme_list)
+                    break
+
+                if page_aweme_list:
+                    await self.batch_get_note_comments(page_aweme_list)
+
                 await asyncio.sleep(config.CRAWLER_MAX_SLEEP_SEC)
                 utils.logger.info(f"[DouYinCrawler.search] Sleeping for {config.CRAWLER_MAX_SLEEP_SEC} seconds after page {page-1}")
             utils.logger.info(f"[DouYinCrawler.search] keyword:{keyword}, aweme_list:{aweme_list}")
@@ -240,8 +265,6 @@ class DouYinCrawler(AbstractCrawler):
     async def get_comments(self, aweme_id: str, semaphore: asyncio.Semaphore) -> None:
         async with semaphore:
             try:
-                # Pass the list of keywords to the get_aweme_all_comments method
-                # Use fixed crawling interval
                 crawl_interval = config.CRAWLER_MAX_SLEEP_SEC
                 await self.dy_client.get_aweme_all_comments(
                     aweme_id=aweme_id,
@@ -250,8 +273,8 @@ class DouYinCrawler(AbstractCrawler):
                     callback=douyin_store.batch_update_dy_aweme_comments,
                     max_count=config.CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES,
                 )
-                # Sleep after fetching comments
                 await asyncio.sleep(crawl_interval)
+                self.recorder.add_record(aweme_id)
                 utils.logger.info(f"[DouYinCrawler.get_comments] Sleeping for {crawl_interval} seconds after fetching comments for aweme {aweme_id}")
                 utils.logger.info(f"[DouYinCrawler.get_comments] aweme_id: {aweme_id} comments have all been obtained and filtered ...")
             except DataFetchError as e:
@@ -283,18 +306,63 @@ class DouYinCrawler(AbstractCrawler):
             video_ids = [video_item.get("aweme_id") for video_item in all_video_list]
             await self.batch_get_note_comments(video_ids)
 
+    async def get_creators_and_videos_follow_mode(self) -> None:
+        utils.logger.info("[DouYinCrawler.follow_mode] Begin follow mode crawling")
+        original_comment_limit = config.CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES
+        config.CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES = config.FOLLOW_MODE_COMMENT_LIMIT
+
+        try:
+            for creator_url in config.DY_CREATOR_ID_LIST:
+                try:
+                    creator_info_parsed = parse_creator_info_from_url(creator_url)
+                    user_id = creator_info_parsed.sec_user_id
+                    utils.logger.info(f"[DouYinCrawler.follow_mode] Checking creator: {user_id}")
+                except ValueError as e:
+                    utils.logger.error(f"[DouYinCrawler.follow_mode] Failed to parse creator URL: {e}")
+                    continue
+
+                creator_info: Dict = await self.dy_client.get_user_info(user_id)
+                if creator_info:
+                    await douyin_store.save_creator(user_id, creator=creator_info)
+
+                # Use get_user_aweme_posts directly to fetch only the first page (latest videos)
+                # This avoids fetching all historical videos which is slow and unnecessary for follow mode
+                utils.logger.info(f"[DouYinCrawler.follow_mode] Fetching video list for creator: {user_id} ...")
+                aweme_post_res = await self.dy_client.get_user_aweme_posts(sec_user_id=user_id)
+                all_video_list = aweme_post_res.get("aweme_list", [])
+                
+                limit = config.FOLLOW_MODE_VIDEO_LIMIT
+                latest_videos = all_video_list[:limit]
+
+                new_videos = self.check_and_filter_new_videos(latest_videos, id_key="aweme_id")
+
+                utils.logger.info(f"[DouYinCrawler.follow_mode] Creator {user_id}: Found {len(latest_videos)} latest videos, {len(new_videos)} are new.")
+
+                if not new_videos:
+                    continue
+
+                await self.fetch_creator_video_detail(new_videos)
+                video_ids = [v.get("aweme_id") for v in new_videos]
+                await self.batch_get_note_comments(video_ids)
+
+        finally:
+            config.CRAWLER_MAX_COMMENTS_COUNT_SINGLENOTES = original_comment_limit
+            utils.logger.info("[DouYinCrawler.follow_mode] Follow mode crawling finished.")
+
     async def fetch_creator_video_detail(self, video_list: List[Dict]):
         """
         Concurrently obtain the specified post list and save the data
         """
+        utils.logger.info(f"[DouYinCrawler.fetch_creator_video_detail] Fetching details for {len(video_list)} videos ...")
         semaphore = asyncio.Semaphore(config.MAX_CONCURRENCY_NUM)
         task_list = [self.get_aweme_detail(post_item.get("aweme_id"), semaphore) for post_item in video_list]
 
         note_details = await asyncio.gather(*task_list)
-        for aweme_item in note_details:
+        for i, aweme_item in enumerate(note_details):
             if aweme_item is not None:
                 await douyin_store.update_douyin_aweme(aweme_item=aweme_item)
                 await self.get_aweme_media(aweme_item=aweme_item)
+                utils.logger.info(f"[DouYinCrawler.fetch_creator_video_detail] Processed video {i+1}/{len(video_list)}: {aweme_item.get('aweme_id')}")
 
     async def create_douyin_client(self, httpx_proxy: Optional[str]) -> DouYinClient:
         """Create douyin client"""

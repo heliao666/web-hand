@@ -18,12 +18,15 @@
 # 使用本代码即表示您同意遵守上述原则和LICENSE中的所有条款。
 
 from abc import ABC, abstractmethod
-from typing import Dict, Optional
+from typing import Dict, Optional, List
 
 from playwright.async_api import BrowserContext, BrowserType, Playwright
+from tools.recorder import CrawlerRecorder
 
 
 class AbstractCrawler(ABC):
+    def __init__(self):
+        self.recorder = CrawlerRecorder()
 
     @abstractmethod
     async def start(self):
@@ -62,6 +65,15 @@ class AbstractCrawler(ABC):
         """
         # Default implementation: fallback to standard mode
         return await self.launch_browser(playwright.chromium, playwright_proxy, user_agent, headless)
+
+    def check_and_filter_new_videos(self, video_list: List[Dict], id_key: str = "aweme_id") -> List[Dict]:
+        new_videos = []
+        for video in video_list:
+            video_id = video.get(id_key)
+            if video_id and not self.recorder.is_crawled(video_id):
+                new_videos.append(video)
+        return new_videos
+
 
 
 class AbstractLogin(ABC):

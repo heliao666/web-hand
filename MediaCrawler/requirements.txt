@@ -28,3 +28,4 @@ motor
 openpyxl
 pytest
 pytest-asyncio
+portalocker
