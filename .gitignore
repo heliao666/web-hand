@@ -103,3 +103,5 @@ yarn-error.log
 # Temporary files
 tmp/
 temp/
+.trae/skills/douyin-author-analyzer/output/*/
+MediaCrawler/data/
