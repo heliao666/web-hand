@@ -1,0 +1,1483 @@
+{
+  "fetch_time": "2026-03-19 11:40:19",
+  "status_code": 0,
+  "total": 51,
+  "word_list": [
+    {
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "hot_value": 0,
+      "hotlist_param": "{\"board_type\":0,\"time\":1773891619}",
+      "is_n1": true,
+      "label": 0,
+      "sentence_id": "2435481",
+      "topic_info": {},
+      "view_count": 0,
+      "word": "习近平会见别尔德穆哈梅多夫",
+      "word_type": 14
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773876147,
+      "group_id": "6670548884697126147",
+      "hot_value": 11812934,
+      "hotlist_param": "{\"board_type\":0,\"rank\":1,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 1,
+      "position": 1,
+      "sentence_id": "2435566",
+      "sentence_tag": 7000,
+      "video_count": 6,
+      "view_count": 63796880,
+      "word": "美联储宣布维持利率不变",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ocQ1QGBl7zfdADMTHWNq836MeyjBzQoAGEcMCe",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ocQ1QGBl7zfdADMTHWNq836MeyjBzQoAGEcMCe~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=XwKVXSzWkpsqmV%2BGdQ2LJTW1U%2FU%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocQ1QGBl7zfdADMTHWNq836MeyjBzQoAGEcMCe~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=yD8KsWjXVUZDtcEkB4Ir3lr0ydY%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/ocQ1QGBl7zfdADMTHWNq836MeyjBzQoAGEcMCe~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=MU8QWh76MaA5m88rs0DYY1nFgv4%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773836307,
+      "group_id": "6712824899334837515",
+      "hot_value": 11289021,
+      "hotlist_param": "{\"board_type\":0,\"rank\":2,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 1,
+      "position": 2,
+      "sentence_id": "2435410",
+      "sentence_tag": 6000,
+      "video_count": 3,
+      "view_count": 59863319,
+      "word": "手机为什么会涨价",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/osH1AGfDNQlG94pANfKuVuun0BwAgE6nFJigQg",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/osH1AGfDNQlG94pANfKuVuun0BwAgE6nFJigQg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OZvuv0HaO2XobPSX9VsRmw7lvNo%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/osH1AGfDNQlG94pANfKuVuun0BwAgE6nFJigQg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=KZdsA2TxjAo%2FPd7dH%2FhgQVFFgrs%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/osH1AGfDNQlG94pANfKuVuun0BwAgE6nFJigQg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Q1bFqp%2F9lTJk1TLeZOOUUG2MINI%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773839283,
+      "group_id": "7617310837905249574",
+      "hot_value": 11064683,
+      "hotlist_param": "{\"board_type\":0,\"rank\":3,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 2,
+      "position": 3,
+      "sentence_id": "2435490",
+      "sentence_tag": 3001,
+      "video_count": 1,
+      "view_count": 65059171,
+      "word": "春季文旅市场暖意正浓",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oMdHtDoQ2xFmAXafAg10jCpE1N95uAifEQbBDs",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMdHtDoQ2xFmAXafAg10jCpE1N95uAifEQbBDs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=RL0MxnGUu59cSkb70eg2mZw%2FSTo%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMdHtDoQ2xFmAXafAg10jCpE1N95uAifEQbBDs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=xXqdXHOtwK6h%2BrAa1Jcng2NbvXs%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oMdHtDoQ2xFmAXafAg10jCpE1N95uAifEQbBDs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=PIlfHTocFHssCLBRgYYhBPig1XU%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773875467,
+      "group_id": "7617654332091651343",
+      "hot_value": 10978711,
+      "hotlist_param": "{\"board_type\":0,\"rank\":4,\"time\":1773891619}",
+      "label": 0,
+      "max_rank": 2,
+      "position": 4,
+      "sentence_id": "2435550",
+      "sentence_tag": 20002,
+      "video_count": 3,
+      "view_count": 61491843,
+      "word": "网友是懂如何拍太阳的",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oYe9HOIggBATXpde4iLE1ldSEfvBJBAIGCY7LJ",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYe9HOIggBATXpde4iLE1ldSEfvBJBAIGCY7LJ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=GdXftjfh9oZDUdssIIFUpWpl0Zk%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oYe9HOIggBATXpde4iLE1ldSEfvBJBAIGCY7LJ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=NOlv5x54QmqfGLserVDUfie778E%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYe9HOIggBATXpde4iLE1ldSEfvBJBAIGCY7LJ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=aMAFXCjp8J3TDx1qqMZlfKJpv64%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773813659,
+      "group_id": "7616944627257693491",
+      "hot_value": 10197123,
+      "hotlist_param": "{\"board_type\":0,\"rank\":5,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 2,
+      "position": 5,
+      "sentence_id": "2434881",
+      "sentence_tag": 16000,
+      "video_count": 3,
+      "view_count": 59835433,
+      "word": "在潮汕服博会被春日好东西种草",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oIHHMLhqpaA4DTB4B9FEgyDTAuA94qfQQvfACB",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oIHHMLhqpaA4DTB4B9FEgyDTAuA94qfQQvfACB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=2ZmsZ7LzoO1obncc%2FcU2tVeAjLo%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIHHMLhqpaA4DTB4B9FEgyDTAuA94qfQQvfACB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=xtkD0fWFXTie8gLg03GHpuap2vg%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oIHHMLhqpaA4DTB4B9FEgyDTAuA94qfQQvfACB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=amgyQ7fZYZn7PAI37cb7G61Xtj4%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773877158,
+      "group_id": "6581809530072536334",
+      "hot_value": 10197075,
+      "hotlist_param": "{\"board_type\":0,\"rank\":6,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 4,
+      "position": 6,
+      "sentence_id": "2435580",
+      "sentence_tag": 5000,
+      "video_count": 4,
+      "view_count": 58790754,
+      "word": "欧冠八强对阵出炉",
+      "word_cover": {
+        "uri": "tos-cn-i-0813/oAZAI3ACGiZmACNAr07IeigAuiEEfA0BI7NxEx",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-i-0813/oAZAI3ACGiZmACNAr07IeigAuiEEfA0BI7NxEx~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=1yDNVYgxGeBvZIOlRZJavCQDTWc%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-i-0813/oAZAI3ACGiZmACNAr07IeigAuiEEfA0BI7NxEx~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=v2k2bpUV%2FrA6BfR0jFtsJ7JY6%2FA%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-i-0813/oAZAI3ACGiZmACNAr07IeigAuiEEfA0BI7NxEx~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=eJTTADLhsYqrrKdELJDd%2FlyPjHI%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773827525,
+      "group_id": "7617053190358324532",
+      "hot_value": 8598134,
+      "hotlist_param": "{\"board_type\":0,\"rank\":7,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 2,
+      "position": 7,
+      "sentence_id": "2435233",
+      "sentence_tag": 3002,
+      "video_count": 1,
+      "view_count": 52626788,
+      "word": "AI短片流金谷恩仇录",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o0A1AAHpDEsFL9JIxI6fBFbumDIXumI7yHfMNg",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o0A1AAHpDEsFL9JIxI6fBFbumDIXumI7yHfMNg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=IDj9%2Fky%2FTL1NBWph3Qao4%2Bhxib4%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0A1AAHpDEsFL9JIxI6fBFbumDIXumI7yHfMNg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OIGCx5r3uR3tujCa1ZON%2Bs0mge4%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0A1AAHpDEsFL9JIxI6fBFbumDIXumI7yHfMNg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=nYAxoXCROLphzbxjK7q4MRwTpKs%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773885793,
+      "group_id": "7617100062955132166",
+      "hot_value": 7827893,
+      "hotlist_param": "{\"board_type\":0,\"rank\":8,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 16,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/16.png",
+      "max_rank": 8,
+      "position": 8,
+      "sentence_id": "2435719",
+      "sentence_tag": 4003,
+      "video_count": 1,
+      "view_count": 44629554,
+      "word": "青海“熊出没”系谣言",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oo2qQIGGTCOIe6mLIGtTeAQyBBO1ed8Ai7Qrtt",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oo2qQIGGTCOIe6mLIGtTeAQyBBO1ed8Ai7Qrtt~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=rmElfgEJ%2FnSA3lDDVglUwVeQlSc%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oo2qQIGGTCOIe6mLIGtTeAQyBBO1ed8Ai7Qrtt~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Eln3U%2Bz6tg1wf3uUzelIW%2FNSRKA%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oo2qQIGGTCOIe6mLIGtTeAQyBBO1ed8Ai7Qrtt~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=BUkjrnGepu14ajEKFg%2Fn5phgCEo%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773734295,
+      "group_id": "6852907893201589518",
+      "hot_value": 7815784,
+      "hotlist_param": "{\"board_type\":0,\"rank\":9,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 4,
+      "position": 9,
+      "post_aweme_info": "{\"music_id\":\"7617829068230183706\",\"most_used_music_id_map\":{\"1128\":\"7617907489425591059\",\"2329\":\"7617907489425591059\",\"8663\":\"7617907489425591059\"}}",
+      "sentence_id": "2433822",
+      "sentence_tag": 1004,
+      "video_count": 10,
+      "view_count": 41219867,
+      "word": "我要做个齐天大圣",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o4uAIBEI7eDC9yg6ESVMF8xAf0CC1pQAA1IsXD",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o4uAIBEI7eDC9yg6ESVMF8xAf0CC1pQAA1IsXD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=tnvS8651jOXooR%2FmUxrowZsKLRY%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4uAIBEI7eDC9yg6ESVMF8xAf0CC1pQAA1IsXD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=ZKcB%2BMZa1W7KohS3KYfZpnt8z6Q%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/o4uAIBEI7eDC9yg6ESVMF8xAf0CC1pQAA1IsXD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=6heUaHxu2aQ46Ak2C8tMJl%2BJ%2BpQ%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773840536,
+      "group_id": "7616655708091880746",
+      "hot_value": 7804728,
+      "hotlist_param": "{\"board_type\":0,\"rank\":10,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 7,
+      "position": 10,
+      "sentence_id": "2435498",
+      "sentence_tag": 20002,
+      "video_count": 3,
+      "view_count": 41029407,
+      "word": "全网寻找小火人的crush",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oImB6pL9IEP77P4HZMaiA6BaI4ikBhbdW2WAU",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oImB6pL9IEP77P4HZMaiA6BaI4ikBhbdW2WAU~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=db9c4XXPEX3JTUf0itQZ7ftJBSY%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oImB6pL9IEP77P4HZMaiA6BaI4ikBhbdW2WAU~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=eJEY6p4BCfIu39t7bcAlwGPUvY0%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oImB6pL9IEP77P4HZMaiA6BaI4ikBhbdW2WAU~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=zt0mmT5T%2B0LLFO%2F3hU%2BBvT7Ds1Q%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773875193,
+      "group_id": "6861941521592096013",
+      "hot_value": 7771496,
+      "hotlist_param": "{\"board_type\":0,\"rank\":11,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 1,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/1.png",
+      "max_rank": 9,
+      "position": 11,
+      "sentence_id": "2435544",
+      "sentence_tag": 5000,
+      "video_count": 1,
+      "view_count": 42669728,
+      "word": "欧冠马竞晋级8强",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ooB9IGZmeDAEKia0nkFeB7TDyBoAiCCdIhfc7E",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ooB9IGZmeDAEKia0nkFeB7TDyBoAiCCdIhfc7E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OvVadILJR1zLBemMKOx0P6qAMlM%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/ooB9IGZmeDAEKia0nkFeB7TDyBoAiCCdIhfc7E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=G52wuHwYZttq9YS34596nT9aN%2B8%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/ooB9IGZmeDAEKia0nkFeB7TDyBoAiCCdIhfc7E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=GU5mmrvxqVlwx4vOIub4ods8ebI%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773837853,
+      "group_id": "7616342941469480232",
+      "hot_value": 7764163,
+      "hotlist_param": "{\"board_type\":0,\"rank\":12,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 5,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/5.png",
+      "max_rank": 6,
+      "position": 12,
+      "sentence_id": "2435457",
+      "sentence_tag": 2002,
+      "video_count": 3,
+      "view_count": 39868029,
+      "word": "樊长玉战场首杀",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oA8EkppGA19uEcqAFmAFTIQD0w8nuHwBWffZOs",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA8EkppGA19uEcqAFmAFTIQD0w8nuHwBWffZOs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=O%2BNrMQnbdCC3Wz52lTZvnT4OyIQ%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA8EkppGA19uEcqAFmAFTIQD0w8nuHwBWffZOs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=aqiSnNpU47%2B8fLz8EpL44EvDdeE%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oA8EkppGA19uEcqAFmAFTIQD0w8nuHwBWffZOs~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=rgtpJKBUbRsQwqAle5PyOrMzEf0%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773824236,
+      "group_id": "7498717422075417893",
+      "hot_value": 7749621,
+      "hotlist_param": "{\"board_type\":0,\"rank\":13,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 8,
+      "position": 13,
+      "post_aweme_info": "{\"music_id\":\"7416401434134268687\",\"most_used_music_id_map\":{\"8663\":\"7416401434134268687\",\"1128\":\"7416401434134268687\",\"2329\":\"7416401434134268687\"}}",
+      "sentence_id": "2435125",
+      "sentence_tag": 1001,
+      "video_count": 3,
+      "view_count": 37320307,
+      "word": "滴血认亲舞蹈版",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oYGXIBALnEaAK7BAKzBcfEIu0ZcHGe0CakbTe5",
+        "url_list": [
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oYGXIBALnEaAK7BAKzBcfEIu0ZcHGe0CakbTe5~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=zoGeBSro3yNr%2BqoOEheD9ABwrmY%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYGXIBALnEaAK7BAKzBcfEIu0ZcHGe0CakbTe5~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=a8XTGQ2BvXH3Fz4ZMVunQAbeDcY%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oYGXIBALnEaAK7BAKzBcfEIu0ZcHGe0CakbTe5~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OMZl9u0Z98Ku9HUay2PLJOaoXRA%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773811790,
+      "group_id": "6836857750920631565",
+      "hot_value": 7749495,
+      "hotlist_param": "{\"board_type\":0,\"rank\":14,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 5,
+      "position": 14,
+      "sentence_id": "2434837",
+      "sentence_tag": 3002,
+      "video_count": 3,
+      "view_count": 33196532,
+      "word": "伊朗处决摩萨德间谍",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oICArs0UCNeKiTnAiRAK1IIB6gpC36KBAqfAiz",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oICArs0UCNeKiTnAiRAK1IIB6gpC36KBAqfAiz~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=8H9d%2B%2FsX7qj7FvOVRsplW%2BlMl1I%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oICArs0UCNeKiTnAiRAK1IIB6gpC36KBAqfAiz~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=wG1wg6dA5WCOW5S5AGVzsiAXU2I%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oICArs0UCNeKiTnAiRAK1IIB6gpC36KBAqfAiz~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=7xdTDfyLid5coaUA2dne96nL7fQ%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773804696,
+      "group_id": "7615909677058462986",
+      "hot_value": 7745710,
+      "hotlist_param": "{\"board_type\":0,\"rank\":15,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 11,
+      "position": 15,
+      "sentence_id": "2434662",
+      "sentence_tag": 2012,
+      "video_count": 3,
+      "view_count": 36589789,
+      "word": "突然get到张凌赫超绝舒适感",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o0IGTcBaqQDuBC5bH30Bb1uAI6Go5eXIeAeL7d",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/o0IGTcBaqQDuBC5bH30Bb1uAI6Go5eXIeAeL7d~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=y73VhQT5NbkaoeLt%2F%2BL864LBEuY%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0IGTcBaqQDuBC5bH30Bb1uAI6Go5eXIeAeL7d~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=iVxV8ylkzH8ut01DTPveaz85MaY%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o0IGTcBaqQDuBC5bH30Bb1uAI6Go5eXIeAeL7d~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=xx7vD2sehPQQc0DgZPI6W%2F8u%2Fzs%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773838232,
+      "group_id": "7402841146630132992",
+      "hot_value": 7739334,
+      "hotlist_param": "{\"board_type\":0,\"rank\":16,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 10,
+      "position": 16,
+      "sentence_id": "2435468",
+      "sentence_tag": 2012,
+      "video_count": 3,
+      "view_count": 33561897,
+      "word": "薛之谦万兽之王演唱会",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oQCdA6fdeXNWzBOBQTQMFv88Qvb3AjCwBE09f7",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQCdA6fdeXNWzBOBQTQMFv88Qvb3AjCwBE09f7~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=F3LN9FblWJ3Jj%2BVgqaKIkNKY0ps%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oQCdA6fdeXNWzBOBQTQMFv88Qvb3AjCwBE09f7~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Jv%2Fy0ziqD8EE8ieIQze39T%2F4b7c%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQCdA6fdeXNWzBOBQTQMFv88Qvb3AjCwBE09f7~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=VIF2a9Uq2XhlMu%2FEntVHYgc5RQk%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773838170,
+      "group_id": "7232564989331756326",
+      "hot_value": 7737888,
+      "hotlist_param": "{\"board_type\":0,\"rank\":17,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 1,
+      "position": 17,
+      "sentence_id": "2435466",
+      "sentence_tag": 12000,
+      "video_count": 7,
+      "view_count": 32329047,
+      "word": "BLG 3:0 G2",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oQe7SdIdnrQyh0GcBDMFeLAQGeApLBEZFCJTPQ",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oQe7SdIdnrQyh0GcBDMFeLAQGeApLBEZFCJTPQ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=eI%2BvydNp68Zzo4hfr9bf0KnIrL4%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQe7SdIdnrQyh0GcBDMFeLAQGeApLBEZFCJTPQ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=fwDRpNvZfzMORVAMhDEcvCsu12E%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oQe7SdIdnrQyh0GcBDMFeLAQGeApLBEZFCJTPQ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=yxCFGOxCoAJ0D3x4JiWTC2%2B3zu8%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773829207,
+      "group_id": "7616940203417343272",
+      "hot_value": 7737067,
+      "hotlist_param": "{\"board_type\":0,\"rank\":18,\"time\":1773891619}",
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 11,
+      "position": 18,
+      "sentence_id": "2435283",
+      "sentence_tag": 2002,
+      "video_count": 1,
+      "view_count": 32245064,
+      "word": "逐玉谢五抱着升职报告来来去去",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oUEAAueN2IAkrdOnolRQ6fCOLgi9tBBOpIk9si",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oUEAAueN2IAkrdOnolRQ6fCOLgi9tBBOpIk9si~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=7nFY11IgBQQ35oFmoScwk8r4Ey0%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oUEAAueN2IAkrdOnolRQ6fCOLgi9tBBOpIk9si~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=F%2B6%2FpSvz%2F36A4RTRLF12sYwzT6o%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oUEAAueN2IAkrdOnolRQ6fCOLgi9tBBOpIk9si~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=toO6GDCNF0hvSYn%2BVXHVW44wW00%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773803776,
+      "group_id": "7617493266082911542",
+      "hot_value": 7735534,
+      "hotlist_param": "{\"board_type\":0,\"rank\":19,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 8,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/8.png",
+      "max_rank": 5,
+      "position": 19,
+      "post_aweme_info": "{\"music_id\":\"7618043873926859546\",\"most_used_music_id_map\":{\"2329\":\"7618043873926859546\",\"8663\":\"7618043873926859546\",\"1128\":\"7618043873926859546\"}}",
+      "sentence_id": "2434634",
+      "sentence_tag": 1001,
+      "video_count": 4,
+      "view_count": 29401156,
+      "word": "万物皆可逐玉刮痧",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o4A9EixGIbMYAPBh9XOa5UPBYXcky034QIiPg",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4A9EixGIbMYAPBh9XOa5UPBYXcky034QIiPg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=ooGmJ5CTxbXvHq4mHL8tfStMpfM%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4A9EixGIbMYAPBh9XOa5UPBYXcky034QIiPg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=8nZalTpC%2BBQZL4FhaRjVG7P7Xy4%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o4A9EixGIbMYAPBh9XOa5UPBYXcky034QIiPg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=nzApAq6xIRgq8wI687I3xphMzoY%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773837580,
+      "group_id": "7578165430772405554",
+      "hot_value": 7728425,
+      "hotlist_param": "{\"board_type\":0,\"rank\":20,\"time\":1773891619}",
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 6,
+      "position": 20,
+      "sentence_id": "2435445",
+      "sentence_tag": 2001,
+      "video_count": 4,
+      "view_count": 27422431,
+      "word": "蜘蛛侠崭新之日首支预告",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ogEUxkgG6iOaVoT0AcC6ImI6f2AKPBANOB1e3i",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ogEUxkgG6iOaVoT0AcC6ImI6f2AKPBANOB1e3i~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=zJFqiLKMUUbwcP49lcOXPGBg4%2B8%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/ogEUxkgG6iOaVoT0AcC6ImI6f2AKPBANOB1e3i~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=RphZOtuCIxaojwzoUR3U4XjMliU%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/ogEUxkgG6iOaVoT0AcC6ImI6f2AKPBANOB1e3i~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=APTJ%2FnQc82DbZgdpNkmpirq%2FMkg%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773833400,
+      "group_id": "7617355798112802067",
+      "hot_value": 7728313,
+      "hotlist_param": "{\"board_type\":0,\"rank\":21,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 16,
+      "position": 21,
+      "sentence_id": "2435360",
+      "sentence_tag": 2012,
+      "video_count": 1,
+      "view_count": 28442199,
+      "word": "林沐然一拳把我给帅懵了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/og30UmuENB9wDQRQKBFpAeVDg6CCyA26fnuAE6",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/og30UmuENB9wDQRQKBFpAeVDg6CCyA26fnuAE6~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=jS%2F2ZJK%2FQg3ePt6UOMccLcH37MQ%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/og30UmuENB9wDQRQKBFpAeVDg6CCyA26fnuAE6~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=HomsSKWUvXJk85949fGfeFkyEuE%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/og30UmuENB9wDQRQKBFpAeVDg6CCyA26fnuAE6~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=airEG1Ng4LskW5AVyUujXgviwso%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773826185,
+      "group_id": "7617181531421447451",
+      "hot_value": 7719184,
+      "hotlist_param": "{\"board_type\":0,\"rank\":22,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 9,
+      "position": 22,
+      "post_aweme_info": "{\"music_id\":\"7618231491985771283\",\"most_used_music_id_map\":{\"2329\":\"7618231491985771283\",\"8663\":\"7618231491985771283\",\"1128\":\"7618231491985771283\"}}",
+      "sentence_id": "2435191",
+      "sentence_tag": 1001,
+      "video_count": 10,
+      "view_count": 27130688,
+      "word": "为了罐罐用上毕生演技",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oETBJcJQqQAsfe1PgQZl5eBpYgI9QDGOTQv7mL",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oETBJcJQqQAsfe1PgQZl5eBpYgI9QDGOTQv7mL~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=rQtH7SpuL1HM1fYp%2F9hVElU9UWg%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oETBJcJQqQAsfe1PgQZl5eBpYgI9QDGOTQv7mL~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=g%2BVm2x36oBZTBFLuFYmAhM5%2FJm0%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/oETBJcJQqQAsfe1PgQZl5eBpYgI9QDGOTQv7mL~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=zq2ZS53im3pohfn5NE%2BVhp3DjHU%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773803739,
+      "group_id": "6802521707555853582",
+      "hot_value": 7718811,
+      "hotlist_param": "{\"board_type\":0,\"rank\":23,\"time\":1773891619}",
+      "label": 17,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/17.png",
+      "max_rank": 5,
+      "position": 23,
+      "sentence_id": "2434633",
+      "sentence_tag": 20000,
+      "video_count": 1,
+      "view_count": 23633643,
+      "word": "一句你好胜过千言万语",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ogAbCDemMgjLe2xA5hl4EvD5LYchFQBeNeUj0A",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ogAbCDemMgjLe2xA5hl4EvD5LYchFQBeNeUj0A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=INd80nPeq7HKhVP5a9L6wg7NxmU%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/ogAbCDemMgjLe2xA5hl4EvD5LYchFQBeNeUj0A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=iGhEqstZB7ZbbJojZorzW66FgEs%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/ogAbCDemMgjLe2xA5hl4EvD5LYchFQBeNeUj0A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=x23RDSEvoGd2eYNi%2B6YP3H6TQtg%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773792992,
+      "group_id": "6580580310050673934",
+      "hot_value": 7712954,
+      "hotlist_param": "{\"board_type\":0,\"rank\":24,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 1,
+      "position": 24,
+      "sentence_id": "2434409",
+      "sentence_tag": 20002,
+      "video_count": 3,
+      "view_count": 24499227,
+      "word": "夜深忽梦少年事",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oEeAgEDFFGjsuK5ER9XIABRAng5QQNYfgpSnXE",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oEeAgEDFFGjsuK5ER9XIABRAng5QQNYfgpSnXE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=XPtca%2Fhjw5oj3CV7UGx0MlU6QeQ%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oEeAgEDFFGjsuK5ER9XIABRAng5QQNYfgpSnXE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=cluomC9eYYhPCuJpgAUL%2FvrssKM%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oEeAgEDFFGjsuK5ER9XIABRAng5QQNYfgpSnXE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=ewgYHDXtLb%2BFBtkf%2BHzwWEfdbj4%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773753321,
+      "group_id": "7618091172522726662",
+      "hot_value": 7705072,
+      "hotlist_param": "{\"board_type\":0,\"rank\":25,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 7,
+      "position": 25,
+      "post_aweme_info": "{\"music_id\":\"7617404965354720063\",\"most_used_music_id_map\":{\"2329\":\"7483110513996548875\",\"8663\":\"7483110513996548875\",\"1128\":\"7483110513996548875\"}}",
+      "sentence_id": "2434294",
+      "sentence_tag": 1001,
+      "video_count": 10,
+      "view_count": 20758832,
+      "word": "当不知火舞遇到方言",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ocKb5IThasYrk0QVbTZAgmanPNipiPAEBD0iI",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/ocKb5IThasYrk0QVbTZAgmanPNipiPAEBD0iI~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OCOtbtCKRvJf%2Ft%2BJDW8u%2FihcBnA%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ocKb5IThasYrk0QVbTZAgmanPNipiPAEBD0iI~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=BTlzHWqQ%2BTCsaFiXCIL3a99t5eQ%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/ocKb5IThasYrk0QVbTZAgmanPNipiPAEBD0iI~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=ibMlMXB%2B4qP9g%2FkvlFY%2BNTGd08g%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773832899,
+      "group_id": "7616313434955732258",
+      "hot_value": 7697358,
+      "hotlist_param": "{\"board_type\":0,\"rank\":26,\"time\":1773891619}",
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 4,
+      "position": 26,
+      "sentence_id": "2435354",
+      "sentence_tag": 2001,
+      "video_count": 3,
+      "view_count": 21132668,
+      "word": "寒战1994全阵容曝光",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oUpQg3uQthVfAppiTFn7AKE40DwwfcAs9TB6tC",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oUpQg3uQthVfAppiTFn7AKE40DwwfcAs9TB6tC~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=nBMEYrTLWx6bvFJUnrYvcUjZK0I%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oUpQg3uQthVfAppiTFn7AKE40DwwfcAs9TB6tC~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=PJau29LvjBG7ysdfgtLa%2FcS%2Bpwo%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oUpQg3uQthVfAppiTFn7AKE40DwwfcAs9TB6tC~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=%2FrfCgAb53Y5d%2FFaE7GXtPl9OL%2Bw%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773838158,
+      "group_id": "7617416262528357683",
+      "hot_value": 7695124,
+      "hotlist_param": "{\"board_type\":0,\"rank\":27,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 22,
+      "position": 27,
+      "sentence_id": "2435465",
+      "sentence_tag": 2012,
+      "video_count": 1,
+      "view_count": 18007179,
+      "word": "邓凯眼镜一戴苏感拉满",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oEtBJd78rQAPTYDLfvfy0eLzsgIjNCG9TQF70L",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEtBJd78rQAPTYDLfvfy0eLzsgIjNCG9TQF70L~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=UXPtyi4O%2Fc%2F7GB%2FG5MEE5YBtDgY%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEtBJd78rQAPTYDLfvfy0eLzsgIjNCG9TQF70L~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=%2BSYIcipB9wSt9%2B2wBxWcG65RYp8%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oEtBJd78rQAPTYDLfvfy0eLzsgIjNCG9TQF70L~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Ucf3cz5UKT5x%2BmNz6uZshg8GVl4%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773751667,
+      "group_id": "6715903570018833676",
+      "hot_value": 7681749,
+      "hotlist_param": "{\"board_type\":0,\"rank\":28,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 9,
+      "position": 28,
+      "post_aweme_info": "{\"music_id\":\"7617731096947493686\",\"most_used_music_id_map\":{\"1128\":\"7617321110278916900\",\"2329\":\"7617321110278916900\",\"8663\":\"7617321110278916900\"}}",
+      "sentence_id": "2434246",
+      "sentence_tag": 1001,
+      "video_count": 6,
+      "view_count": 17279838,
+      "word": "小鸡舞挑战",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oU6I9CiIEAgpeptfyKiN2naGqVkL8AAjBBi9A8",
+        "url_list": [
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oU6I9CiIEAgpeptfyKiN2naGqVkL8AAjBBi9A8~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=1YEEYGkdeiTrQ%2FbtwAVwqUjVoD4%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oU6I9CiIEAgpeptfyKiN2naGqVkL8AAjBBi9A8~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=onYpmCV45wd48EwXkZ%2BNPETlEIY%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oU6I9CiIEAgpeptfyKiN2naGqVkL8AAjBBi9A8~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=H46pYmhVV2647XFpMUapY2XS8VM%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773734045,
+      "group_id": "7617025756351698228",
+      "hot_value": 7675732,
+      "hotlist_param": "{\"board_type\":0,\"rank\":29,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 7,
+      "position": 29,
+      "post_aweme_info": "{\"music_id\":\"7617057321625094950\",\"most_used_music_id_map\":{\"1128\":\"7611891244268047158\",\"2329\":\"7611891244268047158\",\"8663\":\"7611891244268047158\"}}",
+      "sentence_id": "2433816",
+      "sentence_tag": 1001,
+      "video_count": 10,
+      "view_count": 17120455,
+      "word": "没网的八小时他坦白了一切",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o4a1PAGClEIbZBTThpimNiyBIPjWA5NQWDz9g",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/o4a1PAGClEIbZBTThpimNiyBIPjWA5NQWDz9g~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=d03XMh%2FpFsuLUkI6TaDAbACSVk8%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o4a1PAGClEIbZBTThpimNiyBIPjWA5NQWDz9g~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=s9JPz%2FZsNFcaUJwGxMTOisDFyC4%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o4a1PAGClEIbZBTThpimNiyBIPjWA5NQWDz9g~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=1Ho%2FAyAFoQaLle7GvEGgoWP4HeA%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773807733,
+      "group_id": "7347436112291665187",
+      "hot_value": 7670575,
+      "hotlist_param": "{\"board_type\":0,\"rank\":30,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 10,
+      "position": 30,
+      "sentence_id": "2434749",
+      "sentence_tag": 2012,
+      "video_count": 3,
+      "view_count": 14894976,
+      "word": "瞿颖：我为什么没有更红",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oMjgJIb2v2RIABiQi1yIG5slIPAaBQDu4a2ZN",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oMjgJIb2v2RIABiQi1yIG5slIPAaBQDu4a2ZN~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=aTuZQek7xd59IgOwIQ8iofdRzzo%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMjgJIb2v2RIABiQi1yIG5slIPAaBQDu4a2ZN~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=KVF68vkjgvkRKCoMulDUnb%2BLK8Y%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oMjgJIb2v2RIABiQi1yIG5slIPAaBQDu4a2ZN~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=3IPAAzzULQBj8yGIowOhlrDIr3g%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773750766,
+      "group_id": "7617111262501803270",
+      "hot_value": 7670568,
+      "hotlist_param": "{\"board_type\":0,\"rank\":31,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 7,
+      "position": 31,
+      "sentence_id": "2434223",
+      "sentence_tag": 2002,
+      "video_count": 2,
+      "view_count": 11793774,
+      "word": "你好1983首播观后感",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oIt4M8mdDQTMgfeeDLmAXEvjgt2fA6lgbCMrDE",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oIt4M8mdDQTMgfeeDLmAXEvjgt2fA6lgbCMrDE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=3FF4P2yrmoCvIxJN8apfIo%2B4tIA%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oIt4M8mdDQTMgfeeDLmAXEvjgt2fA6lgbCMrDE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=t10iJ%2FISSxs%2BRcC1k0NwAV4eji4%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oIt4M8mdDQTMgfeeDLmAXEvjgt2fA6lgbCMrDE~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Eg%2BAVwrZhXNAeGfZlBF4D1K6JEs%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773811331,
+      "group_id": "7616851419929711924",
+      "hot_value": 7668195,
+      "hotlist_param": "{\"board_type\":0,\"rank\":32,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 5,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/5.png",
+      "max_rank": 7,
+      "position": 32,
+      "sentence_id": "2434824",
+      "sentence_tag": 2002,
+      "video_count": 3,
+      "view_count": 11959389,
+      "word": "她的盛焰白靓靓害人终被害",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oI6CiS82wX3eAIvO0BIG1ti9AzE1opfLBwE5Bk",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oI6CiS82wX3eAIvO0BIG1ti9AzE1opfLBwE5Bk~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=r4U2jhshvJmNa9x7nZiB9JGr4b0%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oI6CiS82wX3eAIvO0BIG1ti9AzE1opfLBwE5Bk~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=bysviaqbcV9gifELSNI4nyxkUTA%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oI6CiS82wX3eAIvO0BIG1ti9AzE1opfLBwE5Bk~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Dl09ZogNdj8AeUOUrqJA28dcxBs%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773838176,
+      "group_id": "7617489519764837674",
+      "hot_value": 7659752,
+      "hotlist_param": "{\"board_type\":0,\"rank\":33,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 26,
+      "position": 33,
+      "sentence_id": "2435467",
+      "sentence_tag": 2012,
+      "video_count": 1,
+      "view_count": 6479249,
+      "word": "听说张翅轮椅篮球赛拿了第一名",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oAqqCLINEAMAebtyfgfM4f2ApPXY0vcveYF7zH",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oAqqCLINEAMAebtyfgfM4f2ApPXY0vcveYF7zH~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=o8qD5uWGIso5Te0vhjhto8ykO5g%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oAqqCLINEAMAebtyfgfM4f2ApPXY0vcveYF7zH~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=U%2Bo0ppXzKutpnd4rt2g%2BTO5ZVL8%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oAqqCLINEAMAebtyfgfM4f2ApPXY0vcveYF7zH~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=HqmbQCWABjE9KVYFWI6b9iUoxV8%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773804777,
+      "group_id": "7616768879038076210",
+      "hot_value": 7654352,
+      "hotlist_param": "{\"board_type\":0,\"rank\":34,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 9,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/9.png",
+      "max_rank": 11,
+      "position": 34,
+      "post_aweme_info": "{\"music_id\":\"7610024508457011254\",\"sticker_id\":\"195957988\",\"most_used_music_id_map\":{\"1128\":\"7610024508457011254\",\"2329\":\"7610024508457011254\",\"8663\":\"7610024508457011254\"},\"most_used_sticker_id\":\"195957988\"}",
+      "sentence_id": "2434665",
+      "sentence_tag": 1001,
+      "video_count": 10,
+      "view_count": 3426875,
+      "word": "直接拿下简简单单四个菜",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o0E1IBJK7VfaAOGTSL2IeSV0FjfBXIpg8ZqbCZ",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0E1IBJK7VfaAOGTSL2IeSV0FjfBXIpg8ZqbCZ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=DaKu5bG1HwvLfyVLz9jLE0det2g%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0E1IBJK7VfaAOGTSL2IeSV0FjfBXIpg8ZqbCZ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=kH9dHIqfmkXC1zQTggMF9nvMLD8%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0E1IBJK7VfaAOGTSL2IeSV0FjfBXIpg8ZqbCZ~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=tbOfj03q3BdIEA4YJ6EBHzsvtRM%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773803522,
+      "group_id": "7617080315890357547",
+      "hot_value": 7648747,
+      "hotlist_param": "{\"board_type\":0,\"rank\":35,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 6,
+      "position": 35,
+      "sentence_id": "2434625",
+      "sentence_tag": 2002,
+      "video_count": 3,
+      "view_count": 2016546,
+      "word": "冬去春来定档0322",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o0YDFCbVhA7WS2M6EBZTEfGueFu6pIAfZEX9wi",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0YDFCbVhA7WS2M6EBZTEfGueFu6pIAfZEX9wi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=uHcW0O%2F0HIm%2FcZvQLwZM%2B2TRYdw%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0YDFCbVhA7WS2M6EBZTEfGueFu6pIAfZEX9wi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=VWmrPf4UG4d6KCggkuHvhvm%2F7KI%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o0YDFCbVhA7WS2M6EBZTEfGueFu6pIAfZEX9wi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=R0aNjkX19RL6pNzxcHQyBK5yqxk%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773802643,
+      "group_id": "7616984670504539426",
+      "hot_value": 7645684,
+      "hotlist_param": "{\"board_type\":0,\"rank\":36,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 3,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/3.png",
+      "max_rank": 6,
+      "position": 36,
+      "sentence_id": "2434598",
+      "sentence_tag": 2002,
+      "video_count": 2,
+      "view_count": 1883440,
+      "word": "周也新剧重启人生",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oUFxchee7TIFtGBsC4GyJbLqN0fcAAIQ6tpPQB",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oUFxchee7TIFtGBsC4GyJbLqN0fcAAIQ6tpPQB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=NyOK3XMjebVblugnWkSdmb2t9Xo%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oUFxchee7TIFtGBsC4GyJbLqN0fcAAIQ6tpPQB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=zPmKQ5JrVbRCEMAch85uzKPoo%2Fk%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oUFxchee7TIFtGBsC4GyJbLqN0fcAAIQ6tpPQB~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=fm8c0m8GDzrTx8QO0vsCBQuz6Dg%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773808101,
+      "group_id": "7614202911438689574",
+      "hot_value": 7643221,
+      "hotlist_param": "{\"board_type\":0,\"rank\":37,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 4,
+      "position": 37,
+      "sentence_id": "2434759",
+      "sentence_tag": 16000,
+      "video_count": 3,
+      "view_count": 12709979,
+      "word": "春日出游空气感上衣",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o8BLMbBAFzyE5Avi1d3aiydPlgc3MbvkIBITa",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8BLMbBAFzyE5Avi1d3aiydPlgc3MbvkIBITa~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=gtxjZ4Sexn2pIfnsfSXO1REfRQw%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8BLMbBAFzyE5Avi1d3aiydPlgc3MbvkIBITa~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=lETlX%2Fp8gto4mgNEUuZeuhpUmR0%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8BLMbBAFzyE5Avi1d3aiydPlgc3MbvkIBITa~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=NIkl1Bb2MET9AJ%2Bse7psdlBba00%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773788792,
+      "group_id": "7472966847296165170",
+      "hot_value": 7640611,
+      "hotlist_param": "{\"board_type\":0,\"rank\":38,\"time\":1773891619}",
+      "label": 0,
+      "max_rank": 7,
+      "position": 38,
+      "sentence_id": "2434353",
+      "sentence_tag": 20002,
+      "video_count": 3,
+      "view_count": 11357448,
+      "word": "不知不觉春节已经过去一个月了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o0x3sHXA9QDAeCDfuFIGVEDpSHkFEAYMBggcju",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o0x3sHXA9QDAeCDfuFIGVEDpSHkFEAYMBggcju~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Np6m9Rf%2FeiVUmPGSHaY0G%2BEA6VU%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o0x3sHXA9QDAeCDfuFIGVEDpSHkFEAYMBggcju~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=N4OLXGMxDnxxATQk7XChf8RzxPc%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/o0x3sHXA9QDAeCDfuFIGVEDpSHkFEAYMBggcju~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=xUt8Y5Y1fSErHckLPBKn7HoT5W8%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773833552,
+      "group_id": "7616965953398822187",
+      "hot_value": 7637591,
+      "hotlist_param": "{\"board_type\":0,\"rank\":39,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 7,
+      "position": 39,
+      "sentence_id": "2435364",
+      "sentence_tag": 2002,
+      "video_count": 1,
+      "view_count": 9976770,
+      "word": "公孙鄞没约到的长公主我约到了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o8Lrv6STcAmeJXJHIpOpl7mC8fyeQtS8BPygIG",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8Lrv6STcAmeJXJHIpOpl7mC8fyeQtS8BPygIG~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=5CAKyIN9mYK0zWIhkGUJVIIn2Zg%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8Lrv6STcAmeJXJHIpOpl7mC8fyeQtS8BPygIG~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=vMzL0M8WWKE%2BhjMvBUeUTHCzgjs%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8Lrv6STcAmeJXJHIpOpl7mC8fyeQtS8BPygIG~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=190GRONfVatX4TVjN0EoHhnFRrA%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773802619,
+      "group_id": "7616476268724376858",
+      "hot_value": 7632722,
+      "hotlist_param": "{\"board_type\":0,\"rank\":40,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 5,
+      "label_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/vjl_avo_upfbvk/ljhwZthlaukjlkulzlp/hotspot_detail_page/5.png",
+      "max_rank": 16,
+      "position": 40,
+      "sentence_id": "2434597",
+      "sentence_tag": 2002,
+      "video_count": 3,
+      "view_count": 7198943,
+      "word": "季雨倾城上位者为爱磕头",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/o87zEPItg3g9AIzhpGQeW8FIATA3C2fbBLCODA",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/o87zEPItg3g9AIzhpGQeW8FIATA3C2fbBLCODA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=BJQTaTo2XIylva%2BoSMGtDHXfIyA%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/o87zEPItg3g9AIzhpGQeW8FIATA3C2fbBLCODA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Lz2BGul%2BsFK9snxnd4znsSlZsSE%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/o87zEPItg3g9AIzhpGQeW8FIATA3C2fbBLCODA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=17mJfI91NCuNma8Tb7ehnoLtnAE%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773733420,
+      "group_id": "7614725775584974089",
+      "hot_value": 7627899,
+      "hotlist_param": "{\"board_type\":0,\"rank\":41,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 11,
+      "position": 41,
+      "post_aweme_info": "{\"music_id\":\"7617040712970652467\",\"most_used_music_id_map\":{\"8663\":\"7617684336623520521\",\"1128\":\"7617684336623520521\",\"2329\":\"7617684336623520521\"}}",
+      "sentence_id": "2433797",
+      "sentence_tag": 1002,
+      "video_count": 7,
+      "view_count": 12806473,
+      "word": "眼睛瞎在小猫上",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oQfpcz9lAnDtZvmETpFOEQsfE2RFQwBu9TDoHA",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQfpcz9lAnDtZvmETpFOEQsfE2RFQwBu9TDoHA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=VA7M0traZbterc1X6nzC6BdlK1g%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQfpcz9lAnDtZvmETpFOEQsfE2RFQwBu9TDoHA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=0aXvsGn2phobAYZJRE3Xb3WsWoY%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oQfpcz9lAnDtZvmETpFOEQsfE2RFQwBu9TDoHA~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=JUiNXL3FgIiTUokX2m86EsonXXI%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773736652,
+      "group_id": "7617034305311659304",
+      "hot_value": 7625737,
+      "hotlist_param": "{\"board_type\":0,\"rank\":42,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 7,
+      "position": 42,
+      "post_aweme_info": "{\"music_id\":\"7618025946083232563\",\"most_used_music_id_map\":{\"2329\":\"7617985720715610906\",\"8663\":\"7617985720715610906\",\"1128\":\"7617985720715610906\"}}",
+      "sentence_id": "2433891",
+      "sentence_tag": 1001,
+      "video_count": 9,
+      "view_count": 4436352,
+      "word": "最美萌宠锅盖头出现了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oQAf6EEgDGAF1EJkaG9l2ufH6JDyABhI3AqpH4",
+        "url_list": [
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oQAf6EEgDGAF1EJkaG9l2ufH6JDyABhI3AqpH4~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=DbZufOcMRtk%2BUe%2Bn%2F%2BYSndQRgWI%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oQAf6EEgDGAF1EJkaG9l2ufH6JDyABhI3AqpH4~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=c0YMhdIj6XcX83GjLZ3K%2F0rh5W4%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oQAf6EEgDGAF1EJkaG9l2ufH6JDyABhI3AqpH4~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=1%2BpgFwS1KFz%2FeZJFVfJxyks4YJs%3D&from=3218412987"
+        ]
+      },
+      "word_sub_board": [
+        3
+      ],
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773801307,
+      "group_id": "7618133671404688690",
+      "hot_value": 7621417,
+      "hotlist_param": "{\"board_type\":0,\"rank\":43,\"time\":1773891619}",
+      "label": 0,
+      "max_rank": 5,
+      "position": 43,
+      "sentence_id": "2434562",
+      "sentence_tag": 13000,
+      "video_count": 3,
+      "view_count": 5803749,
+      "word": "遮天动画首部剧场版定档",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oMbtQUBpAglQ899MoEekfGZAy5TDuFqrXCn91A",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oMbtQUBpAglQ899MoEekfGZAy5TDuFqrXCn91A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=MN%2FysqEgG8ZeEFgP1J5jhFKOUNY%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oMbtQUBpAglQ899MoEekfGZAy5TDuFqrXCn91A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=W3ERcAR7jelKKViWs8xAgkl9Hk8%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oMbtQUBpAglQ899MoEekfGZAy5TDuFqrXCn91A~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=rr%2B4IUR6eFy6lyf9iUfdalVWMTA%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773808445,
+      "group_id": "7617048663743567150",
+      "hot_value": 7614022,
+      "hotlist_param": "{\"board_type\":0,\"rank\":44,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 9,
+      "position": 44,
+      "sentence_id": "2434772",
+      "sentence_tag": 2002,
+      "video_count": 3,
+      "view_count": 11991278,
+      "word": "逐玉重庆含量太高了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oUMeIGIjEDAAKeL40EFtB7TECBcAVCJdIWfA6E",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oUMeIGIjEDAAKeL40EFtB7TECBcAVCJdIWfA6E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OoTaXCka7MinJsxrPNKTR58jVqE%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oUMeIGIjEDAAKeL40EFtB7TECBcAVCJdIWfA6E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=tvi24ftmtzz7dESsHCzNP3JmVuo%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oUMeIGIjEDAAKeL40EFtB7TECBcAVCJdIWfA6E~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=z5zNS6brbYRYYiNWuhb3pOLlr20%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773737335,
+      "group_id": "7092055113716290853",
+      "hot_value": 7613708,
+      "hotlist_param": "{\"board_type\":0,\"rank\":45,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 2,
+      "position": 45,
+      "sentence_id": "2433913",
+      "sentence_tag": 5000,
+      "video_count": 3,
+      "view_count": 5478967,
+      "word": "谁还没有个大鱼梦",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oUfT4viAAZBEvNgjgiD2CpQpuQSAqQ9tEFmAeg",
+        "url_list": [
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/oUfT4viAAZBEvNgjgiD2CpQpuQSAqQ9tEFmAeg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=%2BfpDZpafyXdQmCErLoBkJQelrDU%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oUfT4viAAZBEvNgjgiD2CpQpuQSAqQ9tEFmAeg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=GtMl8V2IoXHOlqUz4UbEjn67G8o%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oUfT4viAAZBEvNgjgiD2CpQpuQSAqQ9tEFmAeg~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=v7DRAEbmY1xGA9eyLpHHkt1Lsbg%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773811356,
+      "group_id": "7616430288570717478",
+      "hot_value": 7610981,
+      "hotlist_param": "{\"board_type\":0,\"rank\":46,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 8,
+      "position": 46,
+      "sentence_id": "2434825",
+      "sentence_tag": 2006,
+      "video_count": 3,
+      "view_count": 5729282,
+      "word": "RED女团来广西大学报到了",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/o8IyQIET9J4uAfDpnF11fr27iI8AnEcwoIRGBi",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8IyQIET9J4uAfDpnF11fr27iI8AnEcwoIRGBi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=EmEEYFfIjdFWTCsk9rsgTVWfIb0%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8IyQIET9J4uAfDpnF11fr27iI8AnEcwoIRGBi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=OXBnLXQqBb8f%2B%2B5sivNaIq8dG7M%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/o8IyQIET9J4uAfDpnF11fr27iI8AnEcwoIRGBi~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=Hu6ZGWVuJX2KV5KwKdfJIjjdbiY%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773805219,
+      "group_id": "7616515125310608646",
+      "hot_value": 7610812,
+      "hotlist_param": "{\"board_type\":0,\"rank\":47,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 1,
+      "position": 47,
+      "sentence_id": "2434675",
+      "sentence_tag": 20002,
+      "video_count": 3,
+      "view_count": 9546516,
+      "word": "用山系机能风踏遍山野",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/ocDBmdIVRWGeACGFNTfF7SACCQIW8BCMQ0MLje",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/ocDBmdIVRWGeACGFNTfF7SACCQIW8BCMQ0MLje~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=au24v1n5x1037Z8IMq8YALxNqaQ%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/ocDBmdIVRWGeACGFNTfF7SACCQIW8BCMQ0MLje~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=8Fh1f3bOVv1VMTl2Y0zejA7hC1Y%3D&from=3218412987",
+          "https://p9-sign.douyinpic.com/tos-cn-p-0015/ocDBmdIVRWGeACGFNTfF7SACCQIW8BCMQ0MLje~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=URdkRAecNolUwwZOOsUeQ15gPWE%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773749051,
+      "group_id": "7618055466451342592",
+      "hot_value": 7593274,
+      "hotlist_param": "{\"board_type\":0,\"rank\":48,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 14,
+      "position": 48,
+      "sentence_id": "2434190",
+      "sentence_tag": 2012,
+      "video_count": 1,
+      "view_count": 10482521,
+      "word": "刘耀文差一度怕自己骄傲吗",
+      "word_cover": {
+        "uri": "tos-cn-p-0015c000-ce/oscJ8XTCCO7QEenBFnAqvIID5gm8cpeCWWfMw9",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015c000-ce/oscJ8XTCCO7QEenBFnAqvIID5gm8cpeCWWfMw9~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=i75y0HrZ2r2p4v5a7Y2C1x%2FdbPw%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015c000-ce/oscJ8XTCCO7QEenBFnAqvIID5gm8cpeCWWfMw9~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=ImL%2FdQ2OHiguOnxTz4EJYPIuYRA%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015c000-ce/oscJ8XTCCO7QEenBFnAqvIID5gm8cpeCWWfMw9~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=5upeDnjpspzwCU2qkLr%2FiJC9IxY%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773829155,
+      "group_id": "7594205100227351848",
+      "hot_value": 7487900,
+      "hotlist_param": "{\"board_type\":0,\"rank\":49,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 8,
+      "position": 49,
+      "sentence_id": "2435282",
+      "sentence_tag": 2002,
+      "video_count": 1,
+      "view_count": 10542789,
+      "word": "一手摘星一手捶地主演孟子义",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oYeg9JrQAmaAlmNp9GQBAnh7SEQPIDF04NEufD",
+        "url_list": [
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oYeg9JrQAmaAlmNp9GQBAnh7SEQPIDF04NEufD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=IFfo8yIMZXkxqMzylqHNeMHJYd4%3D&from=3218412987",
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oYeg9JrQAmaAlmNp9GQBAnh7SEQPIDF04NEufD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=mFRJSkE1xIMu%2FNvhybY3UzJyIcw%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oYeg9JrQAmaAlmNp9GQBAnh7SEQPIDF04NEufD~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=aiZJfCKbgFOA6ItVatzD0Lfqg5I%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    },
+    {
+      "article_detail_count": 0,
+      "can_extend_detail": false,
+      "discuss_video_count": 1,
+      "display_style": 0,
+      "event_time": 1773750491,
+      "group_id": "7616129165910316315",
+      "hot_value": 7423375,
+      "hotlist_param": "{\"board_type\":0,\"rank\":50,\"time\":1773891619}",
+      "is_n1": false,
+      "label": 0,
+      "max_rank": 19,
+      "position": 50,
+      "sentence_id": "2434213",
+      "sentence_tag": 12000,
+      "video_count": 3,
+      "view_count": 4430858,
+      "word": "和平精英冷门挑战大赏",
+      "word_cover": {
+        "uri": "tos-cn-p-0015/oARCiAfETgtupLMNTIB39VAZQfIGFJACD4mSL1",
+        "url_list": [
+          "https://p26-sign.douyinpic.com/tos-cn-p-0015/oARCiAfETgtupLMNTIB39VAZQfIGFJACD4mSL1~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=6910P0mvh1Re0f5yVZwbEYnGdz8%3D&from=3218412987",
+          "https://p3-sign.douyinpic.com/tos-cn-p-0015/oARCiAfETgtupLMNTIB39VAZQfIGFJACD4mSL1~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=%2Fhn2IIKCWLl12pdPlSog3Jz6CQ0%3D&from=3218412987",
+          "https://p11-sign.douyinpic.com/tos-cn-p-0015/oARCiAfETgtupLMNTIB39VAZQfIGFJACD4mSL1~noop.jpeg?lk3s=bfd515bb&x-expires=1773910800&x-signature=tQskmrwMZoKYZ2Jk4jUUPoV%2BXH0%3D&from=3218412987"
+        ]
+      },
+      "word_type": 1
+    }
+  ]
+}
