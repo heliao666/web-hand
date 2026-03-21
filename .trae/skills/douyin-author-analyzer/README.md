@@ -11,7 +11,7 @@
 - ✅ **非口播检测**：无文字内容自动标注"非口播视频"
 - ✅ **完整日志**：每个步骤耗时记录
 - ✅ **批量处理**：支持 txt 文件批量输入多个作者
-- ✅ **增量支持**：视频已存在时自动跳过
+- ✅ **增量支持**：通过 processed_videos.json 记录已处理视频 ID，不依赖视频文件
 
 ## 目录结构
 
@@ -71,7 +71,8 @@ python scripts/analyze_author.py "..." --api-key "sk-..."
 ```
 output/<作者ID>/
 ├── analysis_result.json          # 分析结果（主要交付物）
-├── process_log.json             # 处理日志（耗时记录）
+├── process_log.json              # 处理日志（耗时记录）
+├── processed_videos.json         # 已处理视频 ID 记录（增量判断）
 └── videos/                      # 下载的视频文件
     ├── 7280854932641664319.mp4
     └── ...

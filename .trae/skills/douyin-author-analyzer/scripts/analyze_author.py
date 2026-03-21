@@ -220,6 +220,35 @@ def _fetch_download_url(aweme_id: str) -> Optional[str]:
     return None
 
 
+# ==================== 增量记录 ====================
+
+PROCESSED_FILE = "processed_videos.json"
+
+def load_processed(output_dir: Path) -> dict:
+    """加载已处理记录 {aweme_id: {"processed_at": "...", "author": "..."}}"""
+    pfile = output_dir / PROCESSED_FILE
+    if pfile.exists():
+        try:
+            return json.load(open(pfile, encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
+
+def save_processed(processed: dict, output_dir: Path):
+    pfile = output_dir / PROCESSED_FILE
+    with open(pfile, "w", encoding="utf-8") as f:
+        json.dump(processed, f, ensure_ascii=False, indent=2)
+
+def is_processed(aweme_id: str, processed: dict) -> bool:
+    return aweme_id in processed
+
+def mark_processed(aweme_id: str, author: str, processed: dict):
+    processed[aweme_id] = {
+        "processed_at": datetime.now().isoformat(),
+        "author": author
+    }
+
+
 # ==================== Step 6: 生成总结 ====================
 
 def generate_summary(text: str, api_key: Optional[str] = None) -> tuple[str, float]:
@@ -293,6 +322,8 @@ def analyze_author(author_input: str, output_dir: Optional[Path] = None,
     videos_dir = author_dir / "videos"
     ensure_dir(videos_dir)
 
+    # 加载增量记录
+    processed = load_processed(author_dir)
     video_results = []
 
     for i, video in enumerate(videos, 1):
@@ -311,10 +342,18 @@ def analyze_author(author_input: str, output_dir: Optional[Path] = None,
             "steps": {}
         }
 
+        # 增量检查：只通过 processed_videos.json 判断
+        if is_processed(aweme_id, processed):
+            print(f"  [Step2-6] ⏭️ 已处理过，跳过")
+            v_result["skipped"] = True
+            v_result["steps"]["skipped"] = {"reason": "already_processed"}
+            video_results.append(v_result)
+            continue
+
         # Step 2: 下载视频（优先复用 MediaCrawler 已下载文件）
         t1 = time.time()
         if video_path.exists() and video_path.stat().st_size > 1024:
-            print(f"  [Step2] ⏭️ 视频已存在，跳过下载")
+            print(f"  [Step2] ⏭️ 视频已存在")
             dl_ok, dl_time, dl_err = True, 0.0, ""
         else:
             dl_ok, dl_time, dl_err = download_video(video["video_url"], video_path)
@@ -347,7 +386,13 @@ def analyze_author(author_input: str, output_dir: Optional[Path] = None,
         v_result["steps"]["summary"] = {"duration_seconds": round(sum_t, 2)}
         print(f"  [Step6] 总结: {summary[:60]}...")
         print(f"  ⏱️ 本视频耗时: {time.time() - t1:.1f}s")
+
+        # 标记为已处理
+        mark_processed(aweme_id, author_name, processed)
         video_results.append(v_result)
+
+    # 保存增量记录
+    save_processed(processed, author_dir)
 
     # 汇总
     total_duration = time.time() - overall_start

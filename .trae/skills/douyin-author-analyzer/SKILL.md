@@ -77,7 +77,7 @@ Step 1: 获取用户视频列表
 Step 2: 视频下载
   - 调用 aweme/detail API 获取视频直链
   - requests 下载 MP4 文件到 output/<作者ID>/videos/
-  - 已存在则跳过（增量支持）
+  - 通过 processed_videos.json 判断是否已处理，已处理则跳过
 
 Step 3: OCR 字幕提取（RapidOCR）
   - 每隔 2 秒截取一帧画面
@@ -158,5 +158,5 @@ result = analyze_author(
 
 - **Cookie 有效期**：sessionid 约 37 天，过期需重新登录 SYNAPSEAUTOMATION 控制台
 - **FunASR 首次运行**：自动下载模型（约 2-3GB），确保网络畅通
-- **增量下载**：视频已存在时自动跳过，无需重复下载
+- **增量判断**：通过 processed_videos.json 记录视频 ID，不依赖视频文件是否存在
 - **视频下载失败**：通常是 cookie 过期或网络问题，检查日志中的 error 字段
