@@ -71,18 +71,18 @@ SYNAPSEAUTOMATION/
 │   ├── fastapi_app/          # FastAPI 后端（账号/发布/数据API）
 │   │   ├── api/v1/
 │   │   │   ├── accounts/     # 账号管理 API
-│   │   │   ├── auth/         # 扫码登录 API
-│   │   │   ├── publish/       # 发布任务 API
-│   │   │   ├── analytics/     # 数据分析 API
-│   │   │   └── crawler/       # 爬虫 API（混用）
-│   │   ├── tasks/            # Celery 任务定义
+│   │   │   ├── crawler/       # 爬虫 API（混用）
+│   │   │   ├── campaigns/    # 活动管理 API
+│   │   │   └── agent/         # Manus Agent API│   │   ├── tasks/            # Celery 任务定义
 │   │   └── core/             # 配置/日志/限流
 │   ├── playwright_worker/    # Playwright Worker（独立进程，端口7001）
 │   │   └── worker.py         # 二维码生成 / 创作者后台直连
-│   ├── douyin_tiktok_api/    # 抖音/TikTok 爬虫 SDK（独立项目）
-│   ├── myUtils/              # 业务工具（cookie管理/发布服务/采集调度）
-│   └── app_new/platforms/    # 各平台适配器（登录/上传/数据采集）
-└── syn_frontend_react/       # Next.js 前端（端口3000）
+│   ├── ai_service/           # AI 服务（function calling、模型管理）
+│   ├── app_new/platforms/    # 各平台适配器（登录/上传/数据采集）
+│   ├── automation/           # 自动化工具（OCR、封面生成）
+│   ├── douyin_tiktok_api/    # 抖音/TikTok 爬虫 SDK
+│   ├── myUtils/             # 业务工具（cookie管理/发布服务/采集调度）
+│   └── OpenManus-worker/    # Agent 执行环境（MCP/Manus/SWE）
     └── src/app/              # 页面（account/materials/publish/analytics）
 ```
 
@@ -90,7 +90,7 @@ SYNAPSEAUTOMATION/
 
 | 服务 | 端口 | Agent 调用基址 |
 |------|------|--------------|
-| 后端 FastAPI | 7080 | http://localhost:7080 |
+| 后端 FastAPI | 7000 | http://localhost:7000 |
 | Playwright Worker | 7001 | http://localhost:7001 |
 | 前端 Next.js | 3000 | http://localhost:3000 |
 
@@ -98,22 +98,22 @@ SYNAPSEAUTOMATION/
 
 ```bash
 # 生成二维码（触发 Playwright Worker）
-POST http://localhost:7080/api/v1/auth/qrcode/generate?platform=douyin&account_id=xxx
+POST http://localhost:7000/api/v1/auth/qrcode/generate?platform=douyin&account_id=xxx
 
 # 轮询扫码状态
-GET  http://localhost:7080/api/v1/auth/qrcode/poll?session_id=xxx
+GET  http://localhost:7000/api/v1/auth/qrcode/poll?session_id=xxx
 
 # 验证 Cookie 有效性
-POST http://localhost:7080/api/v1/platforms/douyin/verify-cookie
+POST http://localhost:7000/api/v1/platforms/douyin/verify-cookie
 
 # 创建发布任务
-POST http://localhost:7080/api/v1/publish/direct
+POST http://localhost:7000/api/v1/publish/direct
 
 # 采集数据（抖音/B站）
-POST http://localhost:7080/api/v1/analytics/collect/douyin
+POST http://localhost:7000/api/v1/analytics/collect/douyin
 
 # 获取数据汇总
-GET  http://localhost:7080/api/v1/analytics
+GET  http://localhost:7000/api/v1/analytics
 ```
 
 ### Cookie 持久化路径
@@ -198,14 +198,34 @@ ffmpeg -version
 python -c "from funasr import AutoModel; print('FunASR OK')"
 ```
 
-**输出文件**（每个视频产生5个文件）:
+
+**⚠️ 重要提示**:
+- 阶段2字幕提取：不要调用 `extract_subtitle_funasr.py` 的 `main()` 函数，直接调用 `extract_with_funasr()` 函数
+- 使用绝对路径，不要使用相对路径**输出文件**（每个视频产生5个文件）:
 - `<ID>_文字稿.md`
 - `<ID>_分析报告.md`
 - `<ID>_结构化文字稿.md`
 - `<ID>_游戏主机改编文案.md`
 - `<视频ID>.mp4`（本地下载）
 
-### game-console-rewriter
+
+### douyin-author-analyzer
+
+**触发方式**: 当用户说"分析抖音作者"、"抓取作者视频并分析文案"时调用
+
+**输入**: 作者主页 URL 或 sec_uid（支持多个，用换行或逗号分隔）
+
+**输出**: 每个作者生成两个 JSON 文件（保存在 `./output/<作者ID>/` 目录）:
+- `analysis_result.json` - 分析结果（作者信息、视频列表、统计、摘要）
+- `process_log.json` - 处理日志
+
+**执行流程**:
+1. 获取作者视频列表（调用抖音 /aweme/v1/web/aweme/post/ API）
+2. 视频下载（调用 aweme/detail API 获取直链）
+3. OCR 字幕提取（RapidOCR，每隔2秒截帧）
+4. ASR 字幕提取（FunASR paraformer-zh 模型）
+5. 文稿合并（OCR + ASR 取较长者）
+6. 总结生成（DeepSeek API 生成50-100字摘要）### game-console-rewriter
 
 **触发方式**: 当用户说"改编为游戏主机文案"、"改成PS5文案"时调用
 
@@ -230,7 +250,7 @@ python -c "from funasr import AutoModel; print('FunASR OK')"
 
 ```bash
 # 检查端口占用
-lsof -iTCP:7080 -sTCP:LISTEN -n -P
+lsof -iTCP:7000 -sTCP:LISTEN -n -P
 
 # 停止后端
 pkill -f "uvicorn syn_backend.fastapi_app.main"
@@ -258,7 +278,7 @@ pkill -f "next dev" && cd syn_frontend_react && npm run dev
 ```bash
 # 后端日志（实时）
 cd SYNAPSEAUTOMATION && source synenv/bin/activate
-uvicorn syn_backend.fastapi_app.main:app --host 0.0.0.0 --port 7080 --log-level info
+uvicorn syn_backend.fastapi_app.main:app --host 0.0.0.0 --port 7000 --log-level info
 
 # Celery 日志
 celery -A fastapi_app.tasks.celery_app worker --loglevel=info
@@ -290,11 +310,11 @@ python /tmp/run_funasr.py
 
 ```bash
 # 1. 确认后端和 Worker 在线
-curl http://localhost:7080/health
+curl http://localhost:7000/health
 curl http://localhost:7001/health
 
 # 2. 调用生成二维码接口
-curl -X POST "http://localhost:7080/api/v1/auth/qrcode/generate?platform=douyin&account_id=test"
+curl -X POST "http://localhost:7000/api/v1/auth/qrcode/generate?platform=douyin&account_id=test"
 
 # 3. 返回 base64 图片给用户扫码
 ```
@@ -302,14 +322,14 @@ curl -X POST "http://localhost:7080/api/v1/auth/qrcode/generate?platform=douyin&
 ### 任务：触发抖音数据采集
 
 ```bash
-curl -X POST "http://localhost:7080/api/v1/analytics/collect/douyin" \
+curl -X POST "http://localhost:7000/api/v1/analytics/collect/douyin" \
   -H "Content-Type: application/json" -d '{}'
 ```
 
 ### 任务：创建定时发布任务
 
 ```bash
-curl -X POST "http://localhost:7080/api/v1/publish/direct" \
+curl -X POST "http://localhost:7000/api/v1/publish/direct" \
   -H "Content-Type: application/json" \
   -d '{
     "platform": "douyin",
