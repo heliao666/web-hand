@@ -1,0 +1,24 @@
+{
+  "name": "media-hand",
+  "version": "1.0.0",
+  "description": "Multi-platform social media crawler with Playwright + TypeScript",
+  "type": "module",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "search": "tsx src/cli.ts search",
+    "link": "tsx src/cli.ts link",
+    "creator": "tsx src/cli.ts creator",
+    "follow": "tsx src/cli.ts follow"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
