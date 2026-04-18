@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>media_hand - 短视频内容运营自动化工作台</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0D1117;
+      --bg-card: #161B22;
+      --bg-hover: #21262D;
+      --border-color: #30363D;
+      --accent-primary: #58A6FF;
+      --accent-success: #3FB950;
+      --accent-warning: #D29922;
+      --accent-error: #F85149;
+      --accent-info: #8B949E;
+      --platform-douyin: #FE2C55;
+      --platform-bilibili: #00A1D6;
+      --platform-kuaishou: #FF4906;
+      --platform-xiaohongshu: #FF2442;
+      --text-primary: #E6EDF3;
+      --text-secondary: #8B949E;
+      --text-disabled: #484F58;
+      --shadow-1: 0 1px 3px rgba(0,0,0,0.3);
+      --shadow-2: 0 4px 12px rgba(0,0,0,0.4);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Monaco, monospace;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .layout {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 240px;
+      background: var(--bg-primary);
+      border-right: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .logo-text {
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .logo-text span {
+      color: var(--accent-primary);
+    }
+
+    .nav {
+      flex: 1;
+      padding: 16px 0;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 40px;
+      padding: 0 20px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border-left: 3px solid transparent;
+    }
+
+    .nav-item:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    .nav-item.active {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border-left-color: var(--accent-primary);
+    }
+
+    .nav-icon {
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Main Content */
+    .main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      height: 56px;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+    }
+
+    .page-title {
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .content {
+      flex: 1;
+      padding: 24px;
+      overflow-y: auto;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--accent-primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.1);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--border-color);
+      color: var(--text-primary);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-hover);
+    }
+
+    .btn-danger {
+      background: var(--accent-error);
+      color: white;
+    }
+
+    .btn-icon {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      background: transparent;
+      border: none;
+      border-radius: 6px;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .btn-icon:hover {
+      background: var(--bg-hover);
+      color: var(--text-primary);
+    }
+
+    /* Cards */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: var(--shadow-1);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .stat-value {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    /* Platform Selector */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .platform-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .platform-card:hover {
+      border-color: var(--accent-primary);
+      background: var(--bg-hover);
+    }
+
+    .platform-card.selected {
+      border-color: var(--accent-primary);
+      border-width: 2px;
+      background: var(--bg-card);
+    }
+
+    .platform-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .platform-icon.douyin {
+      background: rgba(254, 44, 85, 0.15);
+      color: var(--platform-douyin);
+    }
+
+    .platform-icon.bilibili {
+      background: rgba(0, 161, 214, 0.15);
+      color: var(--platform-bilibili);
+    }
+
+    .platform-icon.xiaohongshu {
+      background: rgba(255, 36, 66, 0.15);
+      color: var(--platform-xiaohongshu);
+    }
+
+    .platform-name {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    /* Config Panel */
+    .config-panel {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 24px;
+    }
+
+    .config-left {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-primary);
+      font-size: 14px;
+      transition: all 0.15s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+      box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.15);
+    }
+
+    .form-input::placeholder {
+      color: var(--text-disabled);
+    }
+
+    /* Log Output */
+    .log-output {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      height: 200px;
+      overflow-y: auto;
+    }
+
+    .log-line {
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .log-line.success {
+      color: var(--accent-success);
+    }
+
+    .log-line.warning {
+      color: var(--accent-warning);
+    }
+
+    .log-line.error {
+      color: var(--accent-error);
+    }
+
+    .log-time {
+      color: var(--text-disabled);
+      margin-right: 8px;
+    }
+
+    /* Table */
+    .table-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .table th {
+      background: var(--bg-hover);
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 14px;
+    }
+
+    .table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .table tr:hover td {
+      background: var(--bg-hover);
+    }
+
+    .table tr:nth-child(even) td {
+      background: rgba(22, 27, 34, 0.5);
+    }
+
+    .table tr:nth-child(even):hover td {
+      background: var(--bg-hover);
+    }
+
+    .platform-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .platform-badge.douyin {
+      background: rgba(254, 44, 85, 0.15);
+      color: var(--platform-douyin);
+    }
+
+    .platform-badge.bilibili {
+      background: rgba(0, 161, 214, 0.15);
+      color: var(--platform-bilibili);
+    }
+
+    .platform-badge.xiaohongshu {
+      background: rgba(255, 36, 66, 0.15);
+      color: var(--platform-xiaohongshu);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .status-badge.running {
+      background: rgba(63, 185, 80, 0.15);
+      color: var(--accent-success);
+    }
+
+    .status-badge.pending {
+      background: rgba(210, 153, 34, 0.15);
+      color: var(--accent-warning);
+    }
+
+    .status-badge.stopped {
+      background: rgba(139, 148, 158, 0.15);
+      color: var(--text-secondary);
+    }
+
+    .status-badge.error {
+      background: rgba(248, 81, 73, 0.15);
+      color: var(--accent-error);
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* Login Page */
+    .login-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 48px;
+    }
+
+    .qrcode-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .qrcode-placeholder {
+      width: 200px;
+      height: 200px;
+      background: var(--bg-hover);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-disabled);
+      font-size: 14px;
+    }
+
+    .qrcode-status {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .cookie-status {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .cookie-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .cookie-item:last-child {
+      border-bottom: none;
+    }
+
+    .cookie-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cookie-name {
+      font-weight: 500;
+    }
+
+    .cookie-expiry {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    /* Page Sections */
+    .page-section {
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: var(--text-primary);
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      gap: 4px;
+      background: var(--bg-primary);
+      padding: 4px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+    }
+
+    .tab {
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border: none;
+      background: transparent;
+    }
+
+    .tab:hover {
+      color: var(--text-primary);
+    }
+
+    .tab.active {
+      background: var(--bg-card);
+      color: var(--text-primary);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .config-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .login-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .sidebar {
+        display: none;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">media<span>_hand</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-item active">
+          <span class="nav-icon">⚙️</span>
+          <span>爬虫配置</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">📊</span>
+          <span>数据展示</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">🔐</span>
+          <span>登录管理</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">📝</span>
+          <span>操作日志</span>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="header">
+        <h1 class="page-title">爬虫配置</h1>
+        <div class="header-actions">
+          <button class="btn btn-secondary">保存配置</button>
+          <button class="btn btn-primary">启动爬虫</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">1,234</div>
+            <div class="stat-label">总视频数</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">567</div>
+            <div class="stat-label">总创作者</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">89</div>
+            <div class="stat-label">今日新增</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" style="color: var(--accent-success);">●</div>
+            <div class="stat-label">运行中</div>
+          </div>
+        </div>
+
+        <!-- Platform Selector -->
+        <div class="page-section">
+          <h2 class="section-title">选择平台</h2>
+          <div class="platform-grid">
+            <div class="platform-card selected">
+              <div class="platform-icon douyin">抖音</div>
+              <div class="platform-name">抖音</div>
+            </div>
+            <div class="platform-card">
+              <div class="platform-icon bilibili">B站</div>
+              <div class="platform-name">B站</div>
+            </div>
+            <div class="platform-card">
+              <div class="platform-icon xiaohongshu">小红书</div>
+              <div class="platform-name">小红书</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Config Panel -->
+        <div class="page-section">
+          <h2 class="section-title">抓取参数</h2>
+          <div class="config-panel card">
+            <div class="config-left">
+              <div class="form-group">
+                <label class="form-label">关键词</label>
+                <input type="text" class="form-input" placeholder="输入搜索关键词...">
+              </div>
+              <div class="form-group">
+                <label class="form-label">数量限制</label>
+                <input type="number" class="form-input" value="100">
+              </div>
+              <div class="form-group">
+                <label class="form-label">延迟（秒）</label>
+                <input type="number" class="form-input" value="2">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Cookie 状态</label>
+                <div style="color: var(--accent-success); font-size: 14px;">✓ 已登录</div>
+              </div>
+            </div>
+            <div>
+              <div class="form-group">
+                <label class="form-label">实时日志</label>
+                <div class="log-output">
+                  <div class="log-line"><span class="log-time">[12:00:00]</span>系统就绪，等待启动...</div>
+                  <div class="log-line success"><span class="log-time">[12:00:01]</span>✓ Cookie 验证成功</div>
+                  <div class="log-line success"><span class="log-time">[12:00:02]</span>✓ 开始关键词搜索: 游戏攻略</div>
+                  <div class="log-line"><span class="log-time">[12:00:03]</span>正在获取第 1 页数据...</div>
+                  <div class="log-line"><span class="log-time">[12:00:05]</span>已获取 20 条视频数据</div>
+                  <div class="log-line warning"><span class="log-time">[12:00:07]</span>⚠ 检测到反爬机制，降低请求频率</div>
+                  <div class="log-line"><span class="log-time">[12:00:10]</span>正在获取第 2 页数据...</div>
+                  <div class="log-line success"><span class="log-time">[12:00:15]</span>✓ 第 2 页完成，当前进度: 40/100</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Tasks Table -->
+        <div class="page-section">
+          <h2 class="section-title">最近任务</h2>
+          <div class="table-wrapper">
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>任务ID</th>
+                  <th>关键词</th>
+                  <th>平台</th>
+                  <th>状态</th>
+                  <th>进度</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">task_001</td>
+                  <td>游戏攻略</td>
+                  <td><span class="platform-badge douyin">抖音</span></td>
+                  <td><span class="status-badge running"><span class="status-dot"></span>运行中</span></td>
+                  <td>45%</td>
+                  <td><button class="btn-icon">•••</button></td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">task_002</td>
+                  <td>美食教程</td>
+                  <td><span class="platform-badge bilibili">B站</span></td>
+                  <td><span class="status-badge pending"><span class="status-dot"></span>等待中</span></td>
+                  <td>0%</td>
+                  <td><button class="btn-icon">•••</button></td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">task_003</td>
+                  <td>美妆分享</td>
+                  <td><span class="platform-badge xiaohongshu">小红书</span></td>
+                  <td><span class="status-badge stopped"><span class="status-dot"></span>已停止</span></td>
+                  <td>100%</td>
+                  <td><button class="btn-icon">•••</button></td>
+                </tr>
+                <tr>
+                  <td style="font-family: var(--font-mono); font-size: 12px;">task_004</td>
+                  <td>旅游打卡</td>
+                  <td><span class="platform-badge douyin">抖音</span></td>
+                  <td><span class="status-badge error"><span class="status-dot"></span>失败</span></td>
+                  <td>23%</td>
+                  <td><button class="btn-icon">•••</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    // Simple interactive demo
+    const platformCards = document.querySelectorAll('.platform-card');
+    platformCards.forEach(card => {
+      card.addEventListener('click', () => {
+        platformCards.forEach(c => c.classList.remove('selected'));
+        card.classList.add('selected');
+      });
+    });
+
+    const navItems = document.querySelectorAll('.nav-item');
+    navItems.forEach(item => {
+      item.addEventListener('click', () => {
+        navItems.forEach(i => i.classList.remove('active'));
+        item.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

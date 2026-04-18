@@ -1,0 +1,263 @@
+{
+  "platform": "douyin",
+  "cookies": [
+    {
+      "name": "enter_pc_once",
+      "value": "1"
+    },
+    {
+      "name": "UIFID_TEMP",
+      "value": "749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c73239d14d6a05ca35505505c2d68becaa5c33e2ca1b3602402a1e5a5e90d654f79c4e062416954570a68bf54e03ba7bf3c1"
+    },
+    {
+      "name": "s_v_web_id",
+      "value": "verify_mm4mqx3f_kaOzI3oJ_kIu1_4O9X_8zaA_MM7XtMA8zyhc"
+    },
+    {
+      "name": "hevc_supported",
+      "value": "true"
+    },
+    {
+      "name": "passport_csrf_token",
+      "value": "0298e9e0e579cd4a7ad1279ad2c17c00"
+    },
+    {
+      "name": "passport_csrf_token_default",
+      "value": "0298e9e0e579cd4a7ad1279ad2c17c00"
+    },
+    {
+      "name": "fpk1",
+      "value": "U2FsdGVkX19bMcytWGcvLbglXMhOhamEgsQ71kqFVXo+klR1j21CDd1V7DCUmkPXi9IlgSRw+JwnEPElUnEjzQ=="
+    },
+    {
+      "name": "fpk2",
+      "value": "b6070f97dd99fd1a1f729156efd61e89"
+    },
+    {
+      "name": "bd_ticket_guard_client_web_domain",
+      "value": "2"
+    },
+    {
+      "name": "passport_assist_user",
+      "value": "CkEB8mE61twgBf31N2Zbn0LN8Ps87OsdMu2CHowb_dPL6yHI9gPkblIml9mqfEw-kRsW-qC0NYa0UfE4Sy60XAAI8xpKCjwAAAAAAAAAAAAAUB8WOoQTIAvDYox21zfhngAMci_vSFWHEf7iiKX89MikZjk4o1UTkvu_0Pu4dfsfy70Qk-CKDhiJr9ZUIAEiAQMNSx0K"
+    },
+    {
+      "name": "_bd_ticket_crypt_cookie",
+      "value": "030395e5c7f73cfae1d943174d6a4399"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_sign_data_key_web_protect",
+      "value": "756a827a-4dea-b6c6"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_cert_key",
+      "value": "4e4e5e2f-4696-9ef9"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_crypt_sdk",
+      "value": "1eacde89-4738-9300"
+    },
+    {
+      "name": "__security_server_data_status",
+      "value": "1"
+    },
+    {
+      "name": "login_time",
+      "value": "1772180931663"
+    },
+    {
+      "name": "UIFID",
+      "value": "749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c73239d14d6a05ca35505505c2d68becaa5c831de2b3cce5523d2afabe1a7437637f74f7e0a14dcfeaa0193126d9ec9b4f76cd1b00b3eb418f36550c1b56b5495f2ff52b9c6adf1997a4df3b6c7ef170e4154de72ecda662d52bdbcde885248e35db437e40c857e0282ba8ee30c334d98132b04d2e2469f5f24721fd0b4ee9cd0ca4"
+    },
+    {
+      "name": "SelfTabRedDotControl",
+      "value": "%5B%5D"
+    },
+    {
+      "name": "volume_info",
+      "value": "%7B%22isUserMute%22%3Afalse%2C%22isMute%22%3Atrue%2C%22volume%22%3A0.5%7D"
+    },
+    {
+      "name": "douyin.com",
+      "value": ""
+    },
+    {
+      "name": "device_web_cpu_core",
+      "value": "8"
+    },
+    {
+      "name": "device_web_memory_size",
+      "value": "16"
+    },
+    {
+      "name": "dy_swidth",
+      "value": "1680"
+    },
+    {
+      "name": "dy_sheight",
+      "value": "1050"
+    },
+    {
+      "name": "strategyABtestKey",
+      "value": "%221776188249.073%22"
+    },
+    {
+      "name": "enter_pc_once",
+      "value": "1"
+    },
+    {
+      "name": "UIFID_TEMP",
+      "value": "749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c73239d14d6a05ca35505505c2d68becaa5c33e2ca1b3602402a1e5a5e90d654f79c4e062416954570a68bf54e03ba7bf3c1"
+    },
+    {
+      "name": "hevc_supported",
+      "value": "true"
+    },
+    {
+      "name": "passport_csrf_token",
+      "value": "0298e9e0e579cd4a7ad1279ad2c17c00"
+    },
+    {
+      "name": "passport_csrf_token_default",
+      "value": "0298e9e0e579cd4a7ad1279ad2c17c00"
+    },
+    {
+      "name": "bd_ticket_guard_client_web_domain",
+      "value": "2"
+    },
+    {
+      "name": "passport_assist_user",
+      "value": "CkEB8mE61twgBf31N2Zbn0LN8Ps87OsdMu2CHowb_dPL6yHI9gPkblIml9mqfEw-kRsW-qC0NYa0UfE4Sy60XAAI8xpKCjwAAAAAAAAAAAAAUB8WOoQTIAvDYox21zfhngAMci_vSFWHEf7iiKX89MikZjk4o1UTkvu_0Pu4dfsfy70Qk-CKDhiJr9ZUIAEiAQMNSx0K"
+    },
+    {
+      "name": "_bd_ticket_crypt_cookie",
+      "value": "030395e5c7f73cfae1d943174d6a4399"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_sign_data_key_web_protect",
+      "value": "756a827a-4dea-b6c6"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_cert_key",
+      "value": "4e4e5e2f-4696-9ef9"
+    },
+    {
+      "name": "__security_mc_1_s_sdk_crypt_sdk",
+      "value": "1eacde89-4738-9300"
+    },
+    {
+      "name": "__security_server_data_status",
+      "value": "1"
+    },
+    {
+      "name": "login_time",
+      "value": "1772180931663"
+    },
+    {
+      "name": "UIFID",
+      "value": "749b770aa6a177ba6fbed42b6fcf8269d6ef3c63265bceaf64e3282dcaa6c73239d14d6a05ca35505505c2d68becaa5c831de2b3cce5523d2afabe1a7437637f74f7e0a14dcfeaa0193126d9ec9b4f76cd1b00b3eb418f36550c1b56b5495f2ff52b9c6adf1997a4df3b6c7ef170e4154de72ecda662d52bdbcde885248e35db437e40c857e0282ba8ee30c334d98132b04d2e2469f5f24721fd0b4ee9cd0ca4"
+    },
+    {
+      "name": "SelfTabRedDotControl",
+      "value": "%5B%5D"
+    },
+    {
+      "name": "volume_info",
+      "value": "%7B%22isUserMute%22%3Afalse%2C%22isMute%22%3Atrue%2C%22volume%22%3A0.5%7D"
+    },
+    {
+      "name": "__ac_nonce",
+      "value": "069de7b3400863500c775"
+    },
+    {
+      "name": "__ac_signature",
+      "value": "_02B4Z6wo00f019CnGxQAAIDB4zLtV2S8ETvQhz-AAJ4B21"
+    },
+    {
+      "name": "douyin.com",
+      "value": ""
+    },
+    {
+      "name": "performEvaluation%20(file%3A%2F%2F%2FUsers%2Fpeiminhuang%2Fvibe_coding%2Fmedia_hand%2Fchrome-devtools-mcp%2Fbuild%2Fsrc%2Ftools%2Fscript.js%3A88%3A42):3:41",
+      "value": ""
+    },
+    {
+      "name": "IsDouyinActive",
+      "value": "true"
+    },
+    {
+      "name": "is_dash_user",
+      "value": "1"
+    },
+    {
+      "name": "home_can_add_dy_2_desktop",
+      "value": "%221%22"
+    },
+    {
+      "name": "gulu_source_res",
+      "value": "eyJwX2luIjoiMDNiNGFjMGRiMWQ0ZmZiNTUwZTYyMjRmZTA0MTNhMGIwY2QzNjQ1MzQxNDMwNTlhYjI4MjIzZGNjYzQ0MjAxZCJ9"
+    },
+    {
+      "name": "stream_recommend_feed_params",
+      "value": "%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1680%2C%5C%22screen_height%5C%22%3A1050%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A8%2C%5C%22device_memory%5C%22%3A16%2C%5C%22downlink%5C%22%3A10%2C%5C%22effective_type%5C%22%3A%5C%224g%5C%22%2C%5C%22round_trip_time%5C%22%3A0%7D%22"
+    },
+    {
+      "name": "sdk_source_info",
+      "value": "7e276470716a68645a606960273f276364697660272927676c715a6d6069756077273f276364697660272927666d776a68605a607d71606b766c6a6b5a7666776c7571273f275e58272927666a6b766a69605a696c6061273f27636469766027292762696a6764695a7364776c6467696076273f275e592772606761776c7360775927582729277672715a646971273f2763646976602729277f6b5a666475273f2763646976602729276d6a6e5a6b6a716c273f2763646976602729276c6b6f5a7f6367273f27636469766027292771273f273037353136373d3d3433323234272927676c715a75776a716a666a69273f2763646976602778"
+    },
+    {
+      "name": "bit_env",
+      "value": "Snx_QGosRsEMXoxmA_60NrTgHe2LjO1Y7OnrQY-t_O3DSWfYr9wDz5paFKR27vZmiwkaKd554CuRvIwnLdQTzn6bHGpTzrwLZ88FWR42MOJ67bh36obqnSTbyaEXwVlxbvSvdUEWzF4idDon8TG-I2CEMsd1z3D2KYDZJLefbEMRmDTHLgAZcJAAtjr6RpMWCelSQIjtK5Gu3JL1DCcIrXDjWUp0gXVNnFmvCJ_p4YZgoyiRgG8nvq00LBqiMTXFmDdNKsQ0y36_AyzqUmhJPMHlRgOgeuII3celf2S60sso8xyNcrIAshYROz3ryyJUk9jYZA6-Wpig3QfQ5299As1Cd6cLhCpOYei_Xk_kQeXTpqD_foQMCzjYEoQYVJ2zQhtn2gNbZcLMTBgr-wNQ1dgMVqiZqqhuTxROBV8rsVQt4tgycP7eujZnhvGH3I0UvPxUFTIs67Ga52h9VzACeISEh-CWn0vwzKv4h4aDE1cUKE4vy1KKaRER3ylZQ900Jw3hmVdgWAfs1FtfZmqPgqHLOkfEFNlWKFNL_3VOVJw%3D"
+    },
+    {
+      "name": "passport_auth_mix_state",
+      "value": "q8bo0jxdnt1o988driv8cjr84wal28o7y56ckokibylt0ces"
+    },
+    {
+      "name": "stream_recommend_feed_params",
+      "value": "%22%7B%5C%22cookie_enabled%5C%22%3Atrue%2C%5C%22screen_width%5C%22%3A1680%2C%5C%22screen_height%5C%22%3A1050%2C%5C%22browser_online%5C%22%3Atrue%2C%5C%22cpu_core_num%5C%22%3A8%2C%5C%22device_memory%5C%22%3A16%2C%5C%22downlink%5C%22%3A9.6%2C%5C%22effective_type%5C%22%3A%5C%224g%5C%22%2C%5C%22round_trip_time%5C%22%3A0%7D%22"
+    },
+    {
+      "name": "strategyABtestKey",
+      "value": "%221776188220.331%22"
+    },
+    {
+      "name": "publish_badge_show_info",
+      "value": "%220%2C0%2C0%2C1776189341290%22"
+    },
+    {
+      "name": "biz_trace_id",
+      "value": "99729d22"
+    },
+    {
+      "name": "bd_ticket_guard_client_data_v2",
+      "value": "eyJyZWVfcHVibGljX2tleSI6IkJITko5clJrNFJRUThOUHFySG5PSEJ1R05XTDhvM1V1YmQxbndMMy9ONFZZNUh2U0l4amQ5QnhkQ3FFS09kOEFoRlkvMVYzRE9GOHg1N0pWRm80ZENqOD0iLCJ0c19zaWduIjoidHMuMi42NDhlMDhiMDQ0N2UwNTQ2MGY0Njk4ZDdjZmNmYzIzYmJkNTU3ZTA0MjcxYmRmMDA5MTY2ZWY4Yjk4NGIwNzY0YzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsInJlcV9jb250ZW50Ijoic2VjX3RzIiwicmVxX3NpZ24iOiJZalJFSFN1eGZPclF6Wms0azdJV3JXWjdZV2hCSlBLWGl2cGFtNVdxcXdRPSIsInNlY190cyI6IiNaUWRUQ21OUDlvRm9HVFlNeFZBZ1lQNWtoSkxQdjcvNGJVa1NSaW9pT1ErdCsvSXh0eis5R3hIU3ViZDgifQ%3D%3D"
+    },
+    {
+      "name": "IsDouyinActive",
+      "value": "true"
+    },
+    {
+      "name": "bd_ticket_guard_client_data",
+      "value": "eyJiZC10aWNrZXQtZ3VhcmQtdmVyc2lvbiI6MiwiYmQtdGlja2V0LWd1YXJkLWl0ZXJhdGlvbi12ZXJzaW9uIjoxLCJiZC10aWNrZXQtZ3VhcmQtcmVlLXB1YmxpYy1rZXkiOiJCSE5KOXJSazRSUVE4TlBxckhuT0hCdUdOV0w4bzNVdWJkMW53TDMvTjRWWTVIdlNJeGpkOUJ4ZENxRUtPZDhBaEZZLzFWM0RPRjh4NTdKVkZvNGRDajg9IiwiYmQtdGlja2V0LWd1YXJkLXdlYi12ZXJzaW9uIjoyfQ%3D%3D"
+    },
+    {
+      "name": "publish_badge_show_info",
+      "value": "%220%2C0%2C0%2C1776189385577%22"
+    },
+    {
+      "name": "home_can_add_dy_2_desktop",
+      "value": "%221%22"
+    },
+    {
+      "name": "biz_trace_id",
+      "value": "47b067e2"
+    },
+    {
+      "name": "bd_ticket_guard_client_data_v2",
+      "value": "eyJyZWVfcHVibGljX2tleSI6IkJITko5clJrNFJRUThOUHFySG5PSEJ1R05XTDhvM1V1YmQxbndMMy9ONFZZNUh2U0l4amQ5QnhkQ3FFS09kOEFoRlkvMVYzRE9GOHg1N0pWRm80ZENqOD0iLCJ0c19zaWduIjoidHMuMi42NDhlMDhiMDQ0N2UwNTQ2MGY0Njk4ZDdjZmNmYzIzYmJkNTU3ZTA0MjcxYmRmMDA5MTY2ZWY4Yjk4NGIwNzY0YzRmYmU4N2QyMzE5Y2YwNTMxODYyNGNlZGExNDkxMWNhNDA2ZGVkYmViZWRkYjJlMzBmY2U4ZDRmYTAyNTc1ZCIsInJlcV9jb250ZW50Ijoic2VjX3RzIiwicmVxX3NpZ24iOiIzV3NlNzlsZzJEc283OStXNC91dVhiS3BuNTk2UG4zWXpZZWdDR0VWU2tZPSIsInNlY190cyI6IiNSTDlWUFFYVGNIM0xnejdRYngwaHdFV1l6UWVuZnlsai9YOHlvbFNRWGNONTBDempTYzNWWWtSS1R5NnMifQ%3D%3D"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+  "lastUpdate": "2026-04-14T17:56:33.192Z"
+}

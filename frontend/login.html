@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录管理 - media_hand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0D1117;
+      --bg-card: #161B22;
+      --bg-hover: #21262D;
+      --border-color: #30363D;
+      --accent-primary: #58A6FF;
+      --accent-success: #3FB950;
+      --accent-warning: #D29922;
+      --accent-error: #F85149;
+      --accent-info: #8B949E;
+      --platform-douyin: #FE2C55;
+      --platform-bilibili: #00A1D6;
+      --platform-kuaishou: #FF4906;
+      --platform-xiaohongshu: #FF2442;
+      --text-primary: #E6EDF3;
+      --text-secondary: #8B949E;
+      --text-disabled: #484F58;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Monaco, monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+    }
+
+    .layout { display: flex; min-height: 100vh; }
+
+    .sidebar {
+      width: 240px;
+      background: var(--bg-primary);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .logo {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .logo-text { font-size: 18px; font-weight: 600; }
+    .logo-text span { color: var(--accent-primary); }
+
+    .nav { padding: 16px 0; }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 40px;
+      padding: 0 20px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border-left: 3px solid transparent;
+    }
+
+    .nav-item:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-item.active { background: var(--bg-card); color: var(--text-primary); border-left-color: var(--accent-primary); }
+    .nav-icon { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; }
+
+    .main { flex: 1; display: flex; flex-direction: column; }
+
+    .header {
+      height: 56px;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+    }
+
+    .page-title { font-size: 16px; font-weight: 600; }
+
+    .content { flex: 1; padding: 24px; overflow-y: auto; }
+
+    .login-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      max-width: 1000px;
+    }
+
+    .qrcode-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .section-title { font-size: 18px; font-weight: 600; }
+
+    .qrcode-container {
+      width: 200px;
+      height: 200px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .qrcode-icon { font-size: 48px; }
+
+    .qrcode-text { font-size: 12px; color: var(--text-secondary); }
+
+    .platform-selector {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .platform-tab {
+      padding: 8px 16px;
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.15s ease;
+    }
+
+    .platform-tab:hover { background: var(--bg-hover); color: var(--text-primary); }
+
+    .platform-tab.active {
+      background: var(--accent-primary);
+      border-color: var(--accent-primary);
+      color: white;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-secondary { background: transparent; border: 1px solid var(--border-color); color: var(--text-primary); }
+    .btn-secondary:hover { background: var(--bg-hover); }
+
+    .cookie-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    .cookie-list { display: flex; flex-direction: column; gap: 8px; }
+
+    .cookie-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+
+    .cookie-info { display: flex; align-items: center; gap: 12px; }
+
+    .platform-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .platform-icon.douyin { background: rgba(254, 44, 85, 0.15); color: var(--platform-douyin); }
+    .platform-icon.bilibili { background: rgba(0, 161, 214, 0.15); color: var(--platform-bilibili); }
+    .platform-icon.xiaohongshu { background: rgba(255, 36, 66, 0.15); color: var(--platform-xiaohongshu); }
+
+    .cookie-details { display: flex; flex-direction: column; }
+
+    .cookie-name { font-weight: 500; }
+
+    .cookie-expiry { font-size: 12px; color: var(--text-secondary); }
+
+    .cookie-status { display: flex; align-items: center; gap: 8px; }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .status-badge.valid { background: rgba(63, 185, 80, 0.15); color: var(--accent-success); }
+    .status-badge.expired { background: rgba(248, 81, 73, 0.15); color: var(--accent-error); }
+    .status-badge.warning { background: rgba(210, 153, 34, 0.15); color: var(--accent-warning); }
+
+    .status-icon { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+    .history-section {
+      margin-top: 32px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    .history-list { display: flex; flex-direction: column; gap: 12px; }
+
+    .history-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 14px;
+    }
+
+    .history-item:last-child { border-bottom: none; }
+
+    .history-time { font-family: var(--font-mono); font-size: 12px; color: var(--text-secondary); width: 140px; }
+
+    .history-platform { font-weight: 500; width: 80px; }
+
+    .history-status { color: var(--accent-success); }
+
+    @media (max-width: 1024px) {
+      .login-layout { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .sidebar { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">media<span>_hand</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-item">
+          <span class="nav-icon">⚙️</span>
+          <span>爬虫配置</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">📊</span>
+          <span>数据展示</span>
+        </div>
+        <div class="nav-item active">
+          <span class="nav-icon">🔐</span>
+          <span>登录管理</span>
+        </div>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <h1 class="page-title">登录管理</h1>
+      </header>
+
+      <div class="content">
+        <div class="login-layout">
+          <div class="qrcode-section">
+            <h2 class="section-title">扫码登录</h2>
+
+            <div class="platform-selector">
+              <button class="platform-tab active">抖音</button>
+              <button class="platform-tab">B站</button>
+              <button class="platform-tab">小红书</button>
+            </div>
+
+            <div class="qrcode-container">
+              <div class="qrcode-icon">📱</div>
+              <div class="qrcode-text">请使用对应 App 扫码</div>
+            </div>
+
+            <button class="btn btn-secondary">刷新二维码</button>
+          </div>
+
+          <div class="cookie-section">
+            <h2 class="section-title">Cookie 状态</h2>
+
+            <div class="cookie-list">
+              <div class="cookie-item">
+                <div class="cookie-info">
+                  <div class="platform-icon douyin">抖音</div>
+                  <div class="cookie-details">
+                    <div class="cookie-name">抖音账号</div>
+                    <div class="cookie-expiry">有效期: 3 天后到期</div>
+                  </div>
+                </div>
+                <div class="cookie-status">
+                  <span class="status-badge warning">
+                    <span class="status-icon"></span>
+                    有效
+                  </span>
+                  <button class="btn btn-secondary" style="padding: 4px 8px; font-size: 12px;">刷新</button>
+                </div>
+              </div>
+
+              <div class="cookie-item">
+                <div class="cookie-info">
+                  <div class="platform-icon bilibili">B站</div>
+                  <div class="cookie-details">
+                    <div class="cookie-name">B站账号</div>
+                    <div class="cookie-expiry">有效期: 7 天后到期</div>
+                  </div>
+                </div>
+                <div class="cookie-status">
+                  <span class="status-badge valid">
+                    <span class="status-icon"></span>
+                    有效
+                  </span>
+                  <button class="btn btn-secondary" style="padding: 4px 8px; font-size: 12px;">刷新</button>
+                </div>
+              </div>
+
+              <div class="cookie-item">
+                <div class="cookie-info">
+                  <div class="platform-icon xiaohongshu">小红书</div>
+                  <div class="cookie-details">
+                    <div class="cookie-name">小红书账号</div>
+                    <div class="cookie-expiry">已过期 2 天</div>
+                  </div>
+                </div>
+                <div class="cookie-status">
+                  <span class="status-badge expired">
+                    <span class="status-icon"></span>
+                    过期
+                  </span>
+                  <button class="btn btn-secondary" style="padding: 4px 8px; font-size: 12px;">重新登录</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="history-section">
+          <h2 class="section-title">登录历史</h2>
+
+          <div class="history-list">
+            <div class="history-item">
+              <span class="history-time">2024-01-15 14:32</span>
+              <span class="history-platform">抖音</span>
+              <span class="history-status">✓ Token 刷新成功</span>
+            </div>
+            <div class="history-item">
+              <span class="history-time">2024-01-15 10:15</span>
+              <span class="history-platform">B站</span>
+              <span class="history-status">✓ 登录成功</span>
+            </div>
+            <div class="history-item">
+              <span class="history-time">2024-01-14 16:45</span>
+              <span class="history-platform">抖音</span>
+              <span class="history-status">✓ 扫码登录成功</span>
+            </div>
+            <div class="history-item">
+              <span class="history-time">2024-01-14 09:20</span>
+              <span class="history-platform">小红书</span>
+              <span style="color: var(--accent-error);">✗ 登录失败，请重试</span>
+            </div>
+            <div class="history-item">
+              <span class="history-time">2024-01-13 15:30</span>
+              <span class="history-platform">小红书</span>
+              <span class="history-status">✓ Cookie 刷新成功</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.platform-tab');
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

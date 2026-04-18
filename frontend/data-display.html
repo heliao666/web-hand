@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>数据展示 - media_hand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #0D1117;
+      --bg-card: #161B22;
+      --bg-hover: #21262D;
+      --border-color: #30363D;
+      --accent-primary: #58A6FF;
+      --accent-success: #3FB950;
+      --accent-warning: #D29922;
+      --accent-error: #F85149;
+      --accent-info: #8B949E;
+      --platform-douyin: #FE2C55;
+      --platform-bilibili: #00A1D6;
+      --platform-kuaishou: #FF4906;
+      --platform-xiaohongshu: #FF2442;
+      --text-primary: #E6EDF3;
+      --text-secondary: #8B949E;
+      --text-disabled: #484F58;
+      --shadow-1: 0 1px 3px rgba(0,0,0,0.3);
+      --shadow-2: 0 4px 12px rgba(0,0,0,0.4);
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Monaco, monospace;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+    }
+
+    .layout { display: flex; min-height: 100vh; }
+
+    .sidebar {
+      width: 240px;
+      background: var(--bg-primary);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .logo {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .logo-text { font-size: 18px; font-weight: 600; }
+    .logo-text span { color: var(--accent-primary); }
+
+    .nav { padding: 16px 0; }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 40px;
+      padding: 0 20px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border-left: 3px solid transparent;
+    }
+
+    .nav-item:hover { background: var(--bg-hover); color: var(--text-primary); }
+    .nav-item.active { background: var(--bg-card); color: var(--text-primary); border-left-color: var(--accent-primary); }
+    .nav-icon { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; }
+
+    .main { flex: 1; display: flex; flex-direction: column; }
+
+    .header {
+      height: 56px;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+    }
+
+    .page-title { font-size: 16px; font-weight: 600; }
+
+    .header-actions { display: flex; gap: 12px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary { background: var(--accent-primary); color: white; }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .btn-secondary { background: transparent; border: 1px solid var(--border-color); color: var(--text-primary); }
+    .btn-secondary:hover { background: var(--bg-hover); }
+    .btn-icon {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      background: transparent;
+      border: none;
+      border-radius: 6px;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+    .btn-icon:hover { background: var(--bg-hover); color: var(--text-primary); }
+
+    .content { flex: 1; padding: 24px; overflow-y: auto; }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .stat-value {
+      font-family: var(--font-mono);
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .stat-label { font-size: 12px; color: var(--text-secondary); }
+
+    .table-wrapper {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .table { width: 100%; border-collapse: collapse; }
+
+    .table th {
+      background: var(--bg-hover);
+      padding: 12px 16px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 14px;
+    }
+
+    .table tr:last-child td { border-bottom: none; }
+    .table tr:hover td { background: var(--bg-hover); }
+    .table tr:nth-child(even) td { background: rgba(22, 27, 34, 0.5); }
+    .table tr:nth-child(even):hover td { background: var(--bg-hover); }
+
+    .platform-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .platform-badge.douyin { background: rgba(254, 44, 85, 0.15); color: var(--platform-douyin); }
+    .platform-badge.bilibili { background: rgba(0, 161, 214, 0.15); color: var(--platform-bilibili); }
+    .platform-badge.xiaohongshu { background: rgba(255, 36, 66, 0.15); color: var(--platform-xiaohongshu); }
+
+    .action-btn {
+      background: transparent;
+      border: none;
+      color: var(--accent-primary);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .action-btn:hover { text-decoration: underline; }
+
+    .pagination {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+
+    .pagination-info { font-size: 14px; color: var(--text-secondary); }
+
+    .pagination-controls { display: flex; align-items: center; gap: 8px; }
+
+    .pagination-btn {
+      padding: 6px 12px;
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-primary);
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .pagination-btn:hover { background: var(--bg-hover); }
+    .pagination-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .page-select {
+      padding: 6px 12px;
+      background: var(--bg-primary);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-primary);
+      font-size: 14px;
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 10px 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-primary);
+      font-size: 14px;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--accent-primary);
+    }
+
+    .search-input::placeholder { color: var(--text-disabled); }
+
+    @media (max-width: 1024px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .sidebar { display: none; }
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-text">media<span>_hand</span></span>
+      </div>
+      <nav class="nav">
+        <div class="nav-item">
+          <span class="nav-icon">⚙️</span>
+          <span>爬虫配置</span>
+        </div>
+        <div class="nav-item active">
+          <span class="nav-icon">📊</span>
+          <span>数据展示</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">🔐</span>
+          <span>登录管理</span>
+        </div>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <h1 class="page-title">数据展示</h1>
+        <div class="header-actions">
+          <button class="btn btn-secondary">筛选</button>
+          <button class="btn btn-secondary">导出</button>
+          <button class="btn btn-primary">刷新</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">1,234</div>
+            <div class="stat-label">总视频数</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">567</div>
+            <div class="stat-label">总创作者</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">89</div>
+            <div class="stat-label">今日新增</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">12.5万</div>
+            <div class="stat-label">总播放量</div>
+          </div>
+        </div>
+
+        <div class="search-bar">
+          <input type="text" class="search-input" placeholder="搜索标题、作者或关键词...">
+          <button class="btn btn-primary">搜索</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>选择</th>
+                <th>视频标题</th>
+                <th>作者</th>
+                <th>平台</th>
+                <th>播放</th>
+                <th>点赞</th>
+                <th>评论</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="checkbox"></td>
+                <td>【原神】4.0版本新角色培养攻略大全</td>
+                <td>@游戏达人</td>
+                <td><span class="platform-badge douyin">抖音</span></td>
+                <td>12.5万</td>
+                <td>8,234</td>
+                <td>1,567</td>
+                <td><button class="action-btn">查看</button></td>
+              </tr>
+              <tr>
+                <td><input type="checkbox"></td>
+                <td>【必看】零基础学做家常菜第一课</td>
+                <td>@美食杰</td>
+                <td><span class="platform-badge bilibili">B站</span></td>
+                <td>45.2万</td>
+                <td>23,567</td>
+                <td>4,321</td>
+                <td><button class="action-btn">查看</button></td>
+              </tr>
+              <tr>
+                <td><input type="checkbox"></td>
+                <td>2024最新美妆教程来袭！</td>
+                <td>@美妆达人</td>
+                <td><span class="platform-badge xiaohongshu">小红书</span></td>
+                <td>8.9万</td>
+                <td>5,678</td>
+                <td>892</td>
+                <td><button class="action-btn">查看</button></td>
+              </tr>
+              <tr>
+                <td><input type="checkbox"></td>
+                <td>Switch游戏推荐TOP10</td>
+                <td>@主机玩家</td>
+                <td><span class="platform-badge douyin">抖音</span></td>
+                <td>67.3万</td>
+                <td>45,123</td>
+                <td>6,789</td>
+                <td><button class="action-btn">查看</button></td>
+              </tr>
+              <tr>
+                <td><input type="checkbox"></td>
+                <td>【摄影教程】如何拍出高级感照片</td>
+                <td>@摄影师小王</td>
+                <td><span class="platform-badge bilibili">B站</span></td>
+                <td>23.1万</td>
+                <td>12,345</td>
+                <td>2,156</td>
+                <td><button class="action-btn">查看</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pagination">
+          <div class="pagination-info">显示 1-5 条，共 1,234 条</div>
+          <div class="pagination-controls">
+            <button class="pagination-btn" disabled>上一页</button>
+            <span style="color: var(--text-secondary);">第</span>
+            <select class="page-select">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+            </select>
+            <span style="color: var(--text-secondary);">页</span>
+            <button class="pagination-btn">下一页</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
